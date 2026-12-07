@@ -2324,11 +2324,6 @@ hash = "2aec05f4b3dd9c256deb2fc6067c31d25c28cc3733aec13fa8c9b59496843a1c"
 metafile = true
 
 [[files]]
-file = "mods/veil.pw.toml"
-hash = "475a240821a858455d59d6e703a209a18bc24d692b4a2716dc42b46c558ffc83"
-metafile = true
-
-[[files]]
 file = "mods/webdisplays-1-21-1-fork.pw.toml"
 hash = "a6c59f48deba55d3f8e1e5dce941590152ddc4b3f8c1f77d9fafd09cedc74c3b"
 metafile = true
