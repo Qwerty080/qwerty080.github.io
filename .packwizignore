@@ -3,3 +3,7 @@
 
 # Exclude README
 /README.md
+
+# Exclude packwiz and packwand
+/packwiz.exe
+/packwand.exe
