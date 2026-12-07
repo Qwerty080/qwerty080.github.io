@@ -1687,11 +1687,6 @@ hash = "5d9dc431bb896119b411fa847c11bd033050dcfff34fd23a7853fcc52b4a6a7d"
 metafile = true
 
 [[files]]
-file = "mods/SSRD-1.6-1.21.1.pw.toml"
-hash = "d9254f5ffb84bbc6c10917a0104c68a0bc306750d6cf43b410652249c81bbbe4"
-metafile = true
-
-[[files]]
 file = "mods/SimplyBows-neoforge-0.1.2.pw.toml"
 hash = "973beb197b1f44bfd92b9cd21d379dd6d83e025c2ac36aa90f7aa78d0e4051f5"
 metafile = true
