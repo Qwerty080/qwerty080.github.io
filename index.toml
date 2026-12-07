@@ -2284,8 +2284,8 @@ hash = "de7200c6e23beae842f39a5ce947bda34f5ada4087e87d3d812bbe6a86486623"
 metafile = true
 
 [[files]]
-file = "mods/sodium-neoforge-0.8.12-beta.1+mc1.21.1.pw.toml"
-hash = "21016d06a7c1f00a04480139c3e3b1a8c6e0af09b844385527f1023430328b77"
+file = "mods/sodium.pw.toml"
+hash = "abc285fb28b8df872e4c2bb31e04fc23e2724d9c84b4cb6fbc4320fc569c758f"
 metafile = true
 
 [[files]]
