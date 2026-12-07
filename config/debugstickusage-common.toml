@@ -1,0 +1,2 @@
+#Whether Survival Mode players can debug turtle egg counts
+AllowTurtleEggs = true

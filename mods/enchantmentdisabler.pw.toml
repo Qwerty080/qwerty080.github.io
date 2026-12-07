@@ -1,0 +1,13 @@
+name = "EnchantmentDisabler"
+filename = "enchantmentdisabler-3.4.3+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "97291aa42908428801a4ad41069f2a3201c22af1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7375027
+project-id = 912326

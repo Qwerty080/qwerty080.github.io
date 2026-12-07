@@ -1,0 +1,13 @@
+name = "Debug Stick Usage"
+filename = "debugstickusage-0.0.1-demo1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c43369c20bc77f48a07a15296196c1e8faf5f312"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6052240
+project-id = 1171618
