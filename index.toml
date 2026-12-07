@@ -1632,11 +1632,6 @@ hash = "b78feb4299c5f45515395acb765f8b4866c52fb46d3b255d79136b2ca38aceac"
 metafile = true
 
 [[files]]
-file = "mods/enchantmentdisabler.pw.toml"
-hash = "fb43386820e7dff81d3ca111420d33a2f890017e9ee82c3c18235baf3fdd0a51"
-metafile = true
-
-[[files]]
 file = "mods/eternal-nether.pw.toml"
 hash = "63c42204d3507e63b104d6fbacf7b516bf80361e8299fcc8a72eeef9faf93dcc"
 metafile = true
@@ -1982,11 +1977,6 @@ metafile = true
 [[files]]
 file = "mods/toxony.pw.toml"
 hash = "0f9f9a27d47a3086a3b6f41265d85a04393fdf784fed2d939d3e3f2eb3c950c2"
-metafile = true
-
-[[files]]
-file = "mods/veinminer-hc.pw.toml"
-hash = "e5c641236f8809183489bb294338d134b27569bde0bd3eb2e1b0c76240421434"
 metafile = true
 
 [[files]]
