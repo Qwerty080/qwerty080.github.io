@@ -1,0 +1,13 @@
+name = "Enchantment Disabler"
+filename = "enchantmentdisabler-neoforge-3.4.11+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Kd03i2oU/versions/yIBopqS6/enchantmentdisabler-neoforge-3.4.11%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "c8ab41ab31743632e23a0044c408c737ebff8e115d88922aa34e2d68049c9f0da71dfd9f301332dfb7be0dae5457b0dd9e828d84384da7679b3be8e81c749fd5"
+
+[update]
+[update.modrinth]
+mod-id = "Kd03i2oU"
+version = "yIBopqS6"
