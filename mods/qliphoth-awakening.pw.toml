@@ -1,13 +1,13 @@
 name = "Qliphoth Awakening"
-filename = "fdbosses-3.1.0.3-1.21.1.jar"
+filename = "fdbosses-3.2-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3f4f903838cc2080ffd6b3a4baebc5c172f585dd"
+hash = "e42079e55eb25ba1fc0b16ce86c627b7a3d36fdb"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7653113
+file-id = 8373639
 project-id = 1271707

@@ -1,13 +1,13 @@
 name = "e4mc"
-filename = "e4mc-neoforge-6.1.2.jar"
+filename = "e4mc-neoforge-6.2.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "1146ae355c716fbcd60bee90f2c3b2db129612c4"
+hash = "7127478b19531091257b3f58cd734a638200e481"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8225254
+file-id = 9030241
 project-id = 849519

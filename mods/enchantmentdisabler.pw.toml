@@ -1,13 +1,13 @@
 name = "EnchantmentDisabler"
-filename = "enchantmentdisabler-3.4.3+1.21.1-neoforge.jar"
+filename = "enchantmentdisabler-neoforge-3.4.11-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "97291aa42908428801a4ad41069f2a3201c22af1"
+hash = "22bb663a6c6f3b7c68c755a0147df7634cc38333"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7375027
+file-id = 9831302
 project-id = 912326
