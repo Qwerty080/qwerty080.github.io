@@ -2049,6 +2049,11 @@ hash = "2182b3c8141bed204af8dc4b7509d77d61d17949c8bf46bafb9707c2c7ae5b36"
 metafile = true
 
 [[files]]
+file = "mods/lets-do-foundation.pw.toml"
+hash = "eede425f26764e520d80d6d76f132b450eab91b1c3ac642b62f2e613444a3818"
+metafile = true
+
+[[files]]
 file = "mods/letsdo-bakery-neoforge-2.1.6.pw.toml"
 hash = "f04aeebd61c608aa9c44577be87dcfba46e9b04a7fdd5bf4a483e4516b5f6f14"
 metafile = true
@@ -2141,6 +2146,11 @@ metafile = true
 [[files]]
 file = "mods/medieval_buildings_nether_edition-1.21.1-1.0.2-neoforge.pw.toml"
 hash = "f6c25ddb742a88c350aa2d069206cb20677cc04e51f33f7f097d81acc048a7dd"
+metafile = true
+
+[[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "f1fecbcbee6806a14efb3bd38ccf10166b48004967fbe72b6c31224e5e9fc5ea"
 metafile = true
 
 [[files]]
@@ -2311,6 +2321,11 @@ metafile = true
 [[files]]
 file = "mods/toxony-0.10.7.pw.toml"
 hash = "2aec05f4b3dd9c256deb2fc6067c31d25c28cc3733aec13fa8c9b59496843a1c"
+metafile = true
+
+[[files]]
+file = "mods/veil.pw.toml"
+hash = "475a240821a858455d59d6e703a209a18bc24d692b4a2716dc42b46c558ffc83"
 metafile = true
 
 [[files]]
