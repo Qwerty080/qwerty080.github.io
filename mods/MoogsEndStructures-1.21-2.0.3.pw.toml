@@ -1,13 +1,13 @@
 name = "MoogsEndStructures-1.21-2.0.3"
-filename = "MoogsEndStructures-1.21-2.0.3.jar"
+filename = "MoogsEndStructures-universal-1.21-2.2.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/r4PuRGfV/versions/JW80uvhz/MoogsEndStructures-1.21-2.0.3.jar"
+url = "https://cdn.modrinth.com/data/r4PuRGfV/versions/oYzudvmq/MoogsEndStructures-universal-1.21-2.2.0.jar"
 hash-format = "sha512"
-hash = "eaf67a1854fe548f9537dbb0ec60a913d0126980db24840318ced7c3dd0740979b2821100d6acd37e85a73aca6a190d410b4d78d4503dc68e36b23a6dfcc7b17"
+hash = "2fde573fa5fd6ab2ca0a192e55bab9d1e0f775ba0552a88da364a3d82a3bde73a80197ea762b54792e62ade1e157a1e93a994c97c0ce560b544c88b127fa79f5"
 
 [update]
 [update.modrinth]
 mod-id = "r4PuRGfV"
-version = "JW80uvhz"
+version = "oYzudvmq"

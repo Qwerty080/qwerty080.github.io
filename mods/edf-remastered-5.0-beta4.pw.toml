@@ -1,13 +1,13 @@
 name = "edf-remastered-5.0-beta4"
-filename = "edf-remastered-5.0-beta4.jar"
+filename = "edf-remastered-5.0.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/HQsBdHGd/versions/zL0UHyGf/edf-remastered-5.0-beta4.jar"
+url = "https://cdn.modrinth.com/data/HQsBdHGd/versions/5OYoqItD/edf-remastered-5.0.2.jar"
 hash-format = "sha512"
-hash = "bd462ea8b2ba3dd8b802d976cffa9bb9bccbd6de765d6d5cb728757d29c0992584339044f59fca8f4c91839a6dda9ab2824abb1f3f87e78d9f1c5d2f6e5b945a"
+hash = "4bb2774e373e9a6c744f9226c48a29e10a602a06a48bc739f6e703176833c75b7e35f4c5a59cf16a3c3598fed7800d782c93a19ff1be1cf628336e2fcc0e3bf4"
 
 [update]
 [update.modrinth]
 mod-id = "HQsBdHGd"
-version = "zL0UHyGf"
+version = "5OYoqItD"

@@ -1,13 +1,13 @@
 name = "sable-neoforge-1.21.1-2.0.1"
-filename = "sable-neoforge-1.21.1-2.0.1.jar"
+filename = "sable-neoforge-1.21.1-2.0.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/T9PomCSv/versions/znvYZcVX/sable-neoforge-1.21.1-2.0.1.jar"
+url = "https://cdn.modrinth.com/data/T9PomCSv/versions/fg9dTRz9/sable-neoforge-1.21.1-2.0.6.jar"
 hash-format = "sha512"
-hash = "c7ee2724afac4c7c03253ce020677db6a8e398612d069e1c53c408cf013b808273ab16db311d77198435746e47f6f2d7b8b36b0dec871da025ea25f9351deb97"
+hash = "76d293ce751a01cb9c095a3659b0a41e03e005480bc9d76dfdc73ec7c2eabf7923740c7b077921d42616673c496cd5143569f2085ddcebe174fd91d81e2a04b8"
 
 [update]
 [update.modrinth]
 mod-id = "T9PomCSv"
-version = "znvYZcVX"
+version = "fg9dTRz9"

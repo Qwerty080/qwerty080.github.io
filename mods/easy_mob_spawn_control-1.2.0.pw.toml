@@ -1,13 +1,13 @@
 name = "easy_mob_spawn_control-1.2.0"
-filename = "easy_mob_spawn_control-1.2.0.jar"
+filename = "easy_mob_spawn_control-1.8.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/pTXV6gwq/versions/npHo7zcq/easy_mob_spawn_control-1.2.0.jar"
+url = "https://cdn.modrinth.com/data/pTXV6gwq/versions/CWzQlFgT/easy_mob_spawn_control-1.8.0.jar"
 hash-format = "sha512"
-hash = "47f6aa66e59b58d874c348c1cd76b48bd5bc484a036cdcd564aa21de45be7979cf433330a389d2533c587238ae838621312ce996b8f37dbedcceb16a404b1da8"
+hash = "acc67a115153ca0d534dbe8bf0eefe3498d7eebea5962af5bc566e0ff8721f134a5f54d4783944977cafb84bf609c461cdb6d85045f5cee0b00c625cba48a40b"
 
 [update]
 [update.modrinth]
 mod-id = "pTXV6gwq"
-version = "npHo7zcq"
+version = "CWzQlFgT"

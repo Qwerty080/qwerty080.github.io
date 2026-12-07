@@ -1,13 +1,13 @@
 name = "relics-1.21.1-0.12.8"
-filename = "relics-1.21.1-0.12.8.jar"
+filename = "relics-1.21.1-0.12.13.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/OCJRPujW/versions/WKEe9sPL/relics-1.21.1-0.12.8.jar"
+url = "https://cdn.modrinth.com/data/OCJRPujW/versions/T5GaOUso/relics-1.21.1-0.12.13.jar"
 hash-format = "sha512"
-hash = "4490d5d1f7ae24fe69135151b5730018ec7f2e64970349d590564c70d8d67f94d805c5680866086b4c8ba9afb4999b9c0b97b869b6fb24a90808e9ca73974b7f"
+hash = "75437938dc126d8a1f197f163d7bd72115f601b205dedab70666c1ef04e7202ffa335fc5a61aff13fe9ab5db1c2159f3bddf748027f5f3183209888f2fdef360"
 
 [update]
 [update.modrinth]
 mod-id = "OCJRPujW"
-version = "WKEe9sPL"
+version = "T5GaOUso"

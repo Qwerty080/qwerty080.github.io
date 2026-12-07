@@ -1,13 +1,13 @@
 name = "letsdo-brewery-neoforge-2.1.9"
-filename = "letsdo-brewery-neoforge-2.1.9.jar"
+filename = "letsdo-brewery-neoforge-2.1.14.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/b7NV2plI/versions/vzXZ4Pak/letsdo-brewery-neoforge-2.1.9.jar"
+url = "https://cdn.modrinth.com/data/b7NV2plI/versions/fPV9Ioh1/letsdo-brewery-neoforge-2.1.14.jar"
 hash-format = "sha512"
-hash = "10011c6b8064c14d142049f9532f966dd8c44e2ac40f6afb543061c4703e4db5348d29448db520c18e49dc3282f2299a006a7d05328d9a47c615376e3e487fd9"
+hash = "d4a82f29d107c64eac3efadd8d604f4d388ff0b18102bb4d3ebd49745cc4765be21f74550071d01c97568a87f0574ea348655f74faba7feaf5a8a497520d3bb9"
 
 [update]
 [update.modrinth]
 mod-id = "b7NV2plI"
-version = "vzXZ4Pak"
+version = "fPV9Ioh1"
