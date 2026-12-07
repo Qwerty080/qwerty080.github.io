@@ -16,7 +16,7 @@ migrateCopycatsOnInitialize = true
 	inverted_clutch = true
 	empty_fan_catalyst = true
 	parallel_gearbox = true
-	redstone_link_wildcard = true
+	redstone_link_wildcard = false
 	kinetic_battery = true
 	inventory_access_port = true
 	centrifugal_clutch = true
@@ -42,8 +42,6 @@ migrateCopycatsOnInitialize = true
 	copycat_board = true
 	inventory_bridge = true
 	copycat_fence = true
-	brass_chute = true
-	dashboard = true
 
 #.
 #Enable/disable categories of features. Disabling a category hides all related features. Values on server override clients

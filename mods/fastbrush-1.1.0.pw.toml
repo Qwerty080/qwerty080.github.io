@@ -1,0 +1,13 @@
+name = "fastbrush-1.1.0"
+filename = "fastbrush-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/n17xu86J/versions/eXjPMTot/fastbrush-1.1.0.jar"
+hash-format = "sha512"
+hash = "adb1e8700e4fd2c8bbbe595aa5cf79970af92506978c268b435f4d11a45d05cf068c05d9e6e29b929c7a19e83266dc7738404fb1466e83d5ad1883370a211557"
+
+[update]
+[update.modrinth]
+mod-id = "n17xu86J"
+version = "eXjPMTot"
