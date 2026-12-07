@@ -1771,11 +1771,6 @@ hash = "201637bed3d4c63640cab631cf081f660de49b7c20bf031e32902b473350a0be"
 metafile = true
 
 [[files]]
-file = "mods/c2me-neoforge-mc1.21.1-0.3.0+alpha.0.93.jar.pw.toml"
-hash = "830c113759cdd8178f158fa76a3929bbaa59013d1420e06e7f68dd74058ac441"
-metafile = true
-
-[[files]]
 file = "mods/camping-neoforge-1.21.1-2.1.4.pw.toml"
 hash = "c554ea662beb3bf74b9685af9f58f2953ec2a32e3ccae39d890a3e93f375d635"
 metafile = true
