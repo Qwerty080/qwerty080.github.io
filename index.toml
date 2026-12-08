@@ -2099,11 +2099,6 @@ hash = "c406deef72a833c2fafd3690b6d2fcfbeb72905b4324824bdb07358c095dde5e"
 metafile = true
 
 [[files]]
-file = "mods/mcef-neoforge-2.1.6-1.21.1.pw.toml"
-hash = "db9c08d84ea9abb7c830b2d168a69a457bdbc7f74b64e4cbaa43d76549465ed2"
-metafile = true
-
-[[files]]
 file = "mods/mcw-doors-1.1.5-mc1.21.1neoforge.pw.toml"
 hash = "02588d0636374d6d59ae9b05a420cfb514901de9e9cd2c27ebf7e937ed16eb4b"
 metafile = true
