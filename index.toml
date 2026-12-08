@@ -1,2352 +1,2898 @@
-hash-format = "sha256"
+hash-format = "sha512"
 
 [[files]]
 file = "config/CoroUtil/General.toml"
 hash = "6d46bdc090d4bb9bdfb660be4ca94075dc08e09d5fed84108eba92a422a23c49"
+hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
 hash = "19d22c8addf43069ff5c26384a48b5dfaba1164f6ea4c2f61e97b34e6e24aa2d"
+hash-format = "sha256"
 
 [[files]]
 file = "config/Veinminer/BlockPerToolList.toml"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+hash-format = "sha256"
 
 [[files]]
 file = "config/Veinminer/BlocksList.toml"
 hash = "66f2da7ae5750300666c01220acea54527e436388756e1fa28595d7ca391ec47"
+hash-format = "sha256"
 
 [[files]]
 file = "config/Veinminer/GeneralConfig.toml"
 hash = "9d135b42edef6e5ae259071ca565123350c0a0f22fdf5796990134ed6a533e66"
+hash-format = "sha256"
 
 [[files]]
 file = "config/Veinminer/Players/PlayerData.json"
 hash = "1d9f71e7c863a97d645a71485e7c54481c14759dee5420282780cf35e795ae98"
+hash-format = "sha256"
 
 [[files]]
 file = "config/Veinminer/ToolsList.toml"
 hash = "ead95c22caa43f556a5a82d15f61ec9ebbe7220cd6c3a7af5d6b4048b0eab146"
+hash-format = "sha256"
 
 [[files]]
 file = "config/WildfireGender/client.toml"
 hash = "7564c907063623ced28414405931fbfa6803f3b88fa0071e8bca9b16659a1ad4"
+hash-format = "sha256"
 
 [[files]]
 file = "config/adorablehamsterpets/announcements.json"
 hash = "e2127bb80576256a35c6b4e3ba2dceb061e17dc0bc865d6fb4792a7987727cf0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/adorablehamsterpets/main.toml"
 hash = "aae60d4b1c79ec77051e44a5b8922c199cbbdbfa4d8f5bf45fdcccc619524053"
+hash-format = "sha256"
 
 [[files]]
 file = "config/adorablehamsterpets/manifest.cache.json"
 hash = "b118fb1f1b308f1df138a2a798ea8b6cff0f1a149b4bf6174ed9c1bd4338cf6c"
+hash-format = "sha256"
 
 [[files]]
 file = "config/adorablehamsterpets/perks.cache.json"
 hash = "a5b4af70d2670e81923dff8a27910e3ff88d592dd55a1e778e7dc215a0f73d43"
+hash-format = "sha256"
 
 [[files]]
 file = "config/adorablehamsterpets/root.toml"
 hash = "5b99fddfbf7bc18bcbf36515d2348d02f925300df0da4f07301cd6ec45233d7e"
+hash-format = "sha256"
 
 [[files]]
 file = "config/adorablehamsterpets/worldgen.toml"
 hash = "85382dffec8fa8f22eefc946cdb0112bde936b31bfa70400fc3db7051bebdf88"
+hash-format = "sha256"
 
 [[files]]
 file = "config/aeronautics-server.toml"
 hash = "a9302b0253e494e7d80f0a2785bf4514b0b67da85796437ca032482db62be514"
+hash-format = "sha256"
 
 [[files]]
 file = "config/aiimprovements-common.toml"
 hash = "99113ed20833ab95be2a9ca46ffc88e3427b066d4b02646873cdebe2203fd622"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexscaves-client.toml"
 hash = "53f346fb7031389402e1e5c3834fe8be23369e291176a3c031857d01533c28dd"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexscaves-general.toml"
 hash = "8c781ec9a1272cb305543877efa12807b6a78b7a06cae91baf0795765f00e51d"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexscaves_biome_generation/.version"
 hash = "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexscaves_biome_generation/abyssal_chasm.json"
 hash = "7a0aca34fad9cf3895e1f8035fe40fe75c3fbea31fd69f07151cc6d221e224d3"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexscaves_biome_generation/candy_cavity.json"
 hash = "e68dac5fc506c198dedf07566e0184872be730c4d369c4bbb245f5b12673bd19"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexscaves_biome_generation/forlorn_hollows.json"
 hash = "aabb95c7efcedff55a3add91832b1395d767f1b8bc5736064b809f16293481c7"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexscaves_biome_generation/magnetic_caves.json"
 hash = "5b9a96de68eb17b03b5b19808dc2bae7854948c81e57aeda60bab927b4a54e8e"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexscaves_biome_generation/primordial_caves.json"
 hash = "ad81cc492bce6aad55b2becdff94bddde8007070e467445610dc124b4f8d3c68"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexscaves_biome_generation/toxic_caves.json"
 hash = "f9e79d5c2c508e03e72da253925f7060acc9146191df44d5f21f0513a4b34c66"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs-common.toml"
 hash = "d0a4f5d703e0e9756314bc97e7be72e8066702bd5294bd7e599a253def5f9023"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/alligator_snapping_turtle_spawns.json"
 hash = "b2c962e1ec2f65014b97c16621dc6cb8820caac55e993f2db5f826fa87e7dbe0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/anaconda_spawns.json"
 hash = "8e15d68e53a141d14643fba55f3cc63448dee4c94550d825d0da59b51f995ea0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/anteater_spawns.json"
 hash = "f65e31155b2f2e033bed66dc5ec2ce7f6962be3389369ff800b69dfdecb5d990"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/bald_eagle_spawns.json"
 hash = "f0f1a3d700fac98d9e477b1f110ca56523d1850c0640918a1e5d9f9da15bf211"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/banana_slug_spawns.json"
 hash = "ef4ea5b1a4900421e985933a4dcc81ac0cfd1e40249d87475524fea60642e477"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/bison_spawns.json"
 hash = "b95a9b0b1b80ebbf3d7ea6027aa6265e07c1914c068dd18f8bebb0786b1a237c"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/blobfish_spawns.json"
 hash = "7e7b175c33aed22c3d2cd31e215c6243e3790b07a3664b42d130a8f3b897489f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/blue_jay_spawns.json"
 hash = "7d1f784ab378e1e851e73dbb6f81866420c1328d25f754546d82c417bf304644"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/bone_serpent_spawns.json"
 hash = "652c2a676464495dff29204b33fee2b1db081c94f841f3e368b06f9f416ef231"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/bunfungus_spawns.json"
 hash = "27e113507e31a182ed76fa02064ae58452536fbd2d8e26853cdd66cbafa28157"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/cachalot_whale_beached_spawns.json"
 hash = "73b8f83ddfa936642b38af1003e3c47eab6f089ad61612ee5181137409038f57"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/cachalot_whale_spawns.json"
 hash = "5a5927a66e1c24d8b386cb13d4415df2d1dd3522c88ef758137d9150b8787857"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/caiman_spawns.json"
 hash = "542cca079ae671a6d928737b622b205deebfe2aed5864a01b5048f501aec2753"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/capuchin_monkey_spawns.json"
 hash = "83b68d395236771ae9276f48b2988cfa9eb65e14dc41531b37a6b4e77c64859a"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/catfish_spawns.json"
 hash = "f6d84836c75f15c7e6e675409790dfd332a1374c86ac29a9c21f75cf0df7403c"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/cave_centipede_spawns.json"
 hash = "36b830b73b5ffe68683fa71398f9493c21253bfbd3b513f913d88a9c7e31eb2f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/cockroach_spawns.json"
 hash = "2d0c8e8200bbb68914c6946da08086cab49daaaeec7ecc9b8c8eba47d2c3c4a1"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/comb_jelly_spawns.json"
 hash = "cf9ba87b0d2001543fe09d8f6a4c602c03644643a9bd49d1e9ca0b041ab4dc02"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/cosmaw_spawns.json"
 hash = "8e1d05a9b4ab8b923ff4951ef391665f3bdd218d943152f6f1f57509786bc0f7"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/cosmic_cod_spawns.json"
 hash = "aed14e990ed38ee78214b1ea4a15e06bca1b8d098e1e440596be9ab14e4403b8"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/crimson_mosquito_spawns.json"
 hash = "1cf401388aea02d007e088bf7ca8e063220f1f912cd51a6dd70da57e046c0fd1"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/crocodile_spawns.json"
 hash = "672e06a2a1c5956c40e339ecf6a3f3e33d3a653357abb3a2b86c38e763812a44"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/crow_spawns.json"
 hash = "c05de2f6e7bb44fcc65dfe79a84dadabad92302a284765dfefa83021f2a17cd3"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/devils_hole_pupfish_spawns.json"
 hash = "e7855fa7d73f4d3af77f47ddd70b4fcbab7862302d004b4ddae9dddc75c4e402"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/dropbear_spawns.json"
 hash = "ba40881477ddf8b05cd029b0e72e40c6926bec009b99d7dadf08a9abcb10d978"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/elephant_spawns.json"
 hash = "cac271d780a6ed65db7b22e6944b6d456805d72b309865d6293ad6aa4f60c3e2"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/emu_spawns.json"
 hash = "70e30e058709266e665eb6642df126eeee744d05e63d77344501e78cb4a37851"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/endergrade_spawns.json"
 hash = "ca6e68bd3e74eb9cedcdbae4c82f594c4e85bdd54e1d0e35344a3febb9672980"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/enderiophage_spawns.json"
 hash = "846748f4f352dead7fae39221d653713b7cbd775eaf10f80e0dea86f4e9ccb9a"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/farseer.json"
 hash = "d409ed44fc328b64361ed982c8c5612df84c54d08b8a36804f1ec492c1b24d93"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/flutter_spawns.json"
 hash = "f729be2a0bc7bccc88cde40464f990d6074bfcf52a0d1d6719d8ebcd63c496ff"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/fly_spawns.json"
 hash = "e7855fa7d73f4d3af77f47ddd70b4fcbab7862302d004b4ddae9dddc75c4e402"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/flying_fish_spawns.json"
 hash = "5284c91ec65d12ee5849aa286d1973a488db3a95fdf1c1f3f19e883233511771"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/frilled_shark_spawns.json"
 hash = "7e7b175c33aed22c3d2cd31e215c6243e3790b07a3664b42d130a8f3b897489f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/froststalker_spawns.json"
 hash = "2cc43cdc9df3b20cc2eeb75a3c11736558f544571640607d08dec5c0a939c02d"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/gazelle_spawns.json"
 hash = "17a5c3263942410596f91fb0aece138e5115bfabfa2a5913a63406fcb64b42d0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/gelada_monkey_spawns.json"
 hash = "bc8333dbc284015ef6382e7b86ef4e65d0c0a3020a3c3749d8c6835a0609ca0f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/giant_squid_spawns.json"
 hash = "7e7b175c33aed22c3d2cd31e215c6243e3790b07a3664b42d130a8f3b897489f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/gorilla_spawns.json"
 hash = "8c90151f66a632b01e7b8f6998f72618720aae5362c1df0bdd7fefdb13cc20c8"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/grizzly_bear_spawns.json"
 hash = "7d1f784ab378e1e851e73dbb6f81866420c1328d25f754546d82c417bf304644"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/guster_spawns.json"
 hash = "e7f7b29482e6a7159cde6cac5ee881ce21006c3af8afbac0f8862380ee890d2d"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/hammerhead_shark_spawns.json"
 hash = "b327b0296c63cad3aba49394539ec75ed74804fa23742ecb44151da0c2cb6262"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/hummingbird_spawns.json"
 hash = "6aa305d47ca32364d445c04c8a20da36a7ccef97955c27e834d4114604d2785d"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/jerboa_spawns.json"
 hash = "486bdc6b7998cefb468dd4334d5cd862f799c5bb125dab7bfdf9ca799c546b05"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/kangaroo_spawns.json"
 hash = "70e30e058709266e665eb6642df126eeee744d05e63d77344501e78cb4a37851"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/komodo_dragon_spawns.json"
 hash = "15ec4df7835e1b537c5c17e868fad1989afa121f40b025b4532470284e42838b"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/laviathan_spawns.json"
 hash = "07d0215377f12f1299ec46b6277426c3cf957aa1d310c97fa943cdf5ace8d260"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/leafcutter_anthill_spawns.json"
 hash = "f65e31155b2f2e033bed66dc5ec2ce7f6962be3389369ff800b69dfdecb5d990"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/lobster_spawns.json"
 hash = "bb0c918e8dbd4d003417a1bcabb38b8433d1f9be95fe6f8feef95d30616b49a7"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/maned_wolf_spawns.json"
 hash = "8483d96341369b430ff2ebfebd7562b0c58c40b96be541cc88189fc696606a0d"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/mantis_shrimp_spawns.json"
 hash = "fdeec28104444939401b76a5ef855e045a65ac017a6cb5a95c4fe2b1efd34f41"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/mimic_octopus_spawns.json"
 hash = "b1d2212502e10784f9570d8532760ac633ba92b1ca5582cb82262cca1b309aa5"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/mimicube_spawns.json"
 hash = "f56695c60bf45ccd06c91a7efc6d0cc4d364aee4d0ba93d69d6de7a89e772fe1"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/moose_spawns.json"
 hash = "e32817696a069841bdafd69ba3e395b7bd72602ccc4df8468279b0ee7e8ac236"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/mudskipper_spawns.json"
 hash = "542cca079ae671a6d928737b622b205deebfe2aed5864a01b5048f501aec2753"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/mungus_spawns.json"
 hash = "27e113507e31a182ed76fa02064ae58452536fbd2d8e26853cdd66cbafa28157"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/murmur.json"
 hash = "36b830b73b5ffe68683fa71398f9493c21253bfbd3b513f913d88a9c7e31eb2f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/orca_spawns.json"
 hash = "42a7171b73061d1fb46f88e26dc47cdab4ab4a81b7c145e21ac00dd6692e9439"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/platypus_spawns.json"
 hash = "2c6fb5fda7290ea523340da5c43379f832deb3b05a4787fcc2a1875c6c372b41"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/potoo_spawns.json"
 hash = "59c5832a40ef0e7212a4d499862f931a5dfcd3ff6d68598153f1274191b0939d"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/raccoon_spawns.json"
 hash = "041ae6f0d8066aa98ecc3a25dfd16cbd044d201a9fa5c75f132dd357eef7e901"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/rain_frog_spawns.json"
 hash = "486bdc6b7998cefb468dd4334d5cd862f799c5bb125dab7bfdf9ca799c546b05"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/rattlesnake_spawns.json"
 hash = "cc788f89838e3922dd1d01d0c304559b1312d9e858f423f8093ef7d4053c6c28"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/rhinoceros_spawns.json"
 hash = "17a5c3263942410596f91fb0aece138e5115bfabfa2a5913a63406fcb64b42d0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/roadrunner_spawns.json"
 hash = "cc788f89838e3922dd1d01d0c304559b1312d9e858f423f8093ef7d4053c6c28"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/rocky_roller_spawns.json"
 hash = "a8b7d484adc606e3642d18ed3d8a7b23e60f83c46a17fa142d135d67b3393806"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/seagull_spawns.json"
 hash = "4dca182ebef46ea0076b8e8066add18f69527cf2f81da83e77e0409127c92dc4"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/seal_spawns.json"
 hash = "e3e339f2e42cac6d94ba7e3c270a5015e6eb0c5bd5cd8da43744233e71716723"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/shoebill_spawns.json"
 hash = "56e9173a4dd8c19b42884157a155589cb43f7fb12ea8973f045f4c6d2b601f56"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/skelewag_spawns.json"
 hash = "353fb24ad5592af296807a73bf7af8d3520521ab98f52967d03506ba72a4847c"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/skreecher.json"
 hash = "82e2559c68421a60e33ec27a5e7b6ed6d532b035eb33619f1485ad7f61704a1c"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/skunk_spawns.json"
 hash = "8454cdf8d7ceed92e8f7bf6a26074190646199d382852b88cf59309cbc0dc5f9"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/snow_leopard_spawns.json"
 hash = "062dfadb1d57364c8a45170f5cd6c6a89797ff48f52f51865b5bb06533c1ad63"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/soul_vulture_spawns.json"
 hash = "f98bf4c1d1b0921b3c02d21d4d850df1aae1d31374caabce1cf288a84f7b44f6"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/spectre_spawns.json"
 hash = "ca6e68bd3e74eb9cedcdbae4c82f594c4e85bdd54e1d0e35344a3febb9672980"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/straddler_spawns.json"
 hash = "63afa20424aad66f25af4dcaa09a4f8b94055968e07b1d16d6cf6e37ac57df1c"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/stradpole_spawns.json"
 hash = "63afa20424aad66f25af4dcaa09a4f8b94055968e07b1d16d6cf6e37ac57df1c"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/sugar_glider_spawns.json"
 hash = "cec5208e2e9f12aa8ce13d0f6d34a18500a77d143441c9b511df21c623fe368f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/sunbird_spawns.json"
 hash = "7b82ff39e191bd213cd8ecf06ff9a78c4658e6f6b9d8b48a4fcc4017e7268cb5"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/tarantula_hawk_spawns.json"
 hash = "486bdc6b7998cefb468dd4334d5cd862f799c5bb125dab7bfdf9ca799c546b05"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/tasmanian_devil_spawns.json"
 hash = "a96fdeb86ba5974cbde7d8ed5f36883b21567209890f077e5d2f967f6e71c558"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/terrapin_spawns.json"
 hash = "2c6fb5fda7290ea523340da5c43379f832deb3b05a4787fcc2a1875c6c372b41"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/tiger_spawns.json"
 hash = "f88fc1b519759fe41347afca59030619365e173c577e8c1adfcb88777078d066"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/toucan_spawns.json"
 hash = "f65e31155b2f2e033bed66dc5ec2ce7f6962be3389369ff800b69dfdecb5d990"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/triops_spawns.json"
 hash = "486bdc6b7998cefb468dd4334d5cd862f799c5bb125dab7bfdf9ca799c546b05"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/tusklin_spawns.json"
 hash = "f77be9f2dd0db0b9a0861b122ba11bee27434cddf7b2f25c2235685051630e45"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/underminer.json"
 hash = "2d0c8e8200bbb68914c6946da08086cab49daaaeec7ecc9b8c8eba47d2c3c4a1"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/void_worm_spawns.json"
 hash = "6712a2d6165ed52b7d251a8fc4cbfb6c1f834210a8bda82b55440402fd2d3273"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/warped_mosco_spawns.json"
 hash = "6712a2d6165ed52b7d251a8fc4cbfb6c1f834210a8bda82b55440402fd2d3273"
+hash-format = "sha256"
 
 [[files]]
 file = "config/alexsmobs/warped_toad_spawns.json"
 hash = "72126b26d7f3ae03b80df97dd103e0cec87d10829e86ac8b08da23abc7b318d8"
+hash-format = "sha256"
 
 [[files]]
 file = "config/almanac-common.toml"
 hash = "43303ea5835f439a1fc1e7eb771834cfce26450a2381ad192621e4ed5532ff29"
+hash-format = "sha256"
 
 [[files]]
 file = "config/amendments-client.toml"
 hash = "66e4ee04393757b3f4b2011ab7ba68facfb6832442b03138d2eaff99056b921b"
+hash-format = "sha256"
 
 [[files]]
 file = "config/amendments-common.toml"
 hash = "eefc934d6011bbb9ef3db5efc504056d2482e2818005db028bfaa7daca39ed0c"
+hash-format = "sha256"
 
 [[files]]
 file = "config/apotheosis/apothic_attributes.cfg"
 hash = "497f53dab0a52a0e53a1f3a57faa5ff53bb9ca8e5aa03db0b2cc227ce4aaaf1f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/artifacts/client.toml"
 hash = "3921700655db2af439702410ce0f4771955fa426b8b184ccb569721063da2a70"
+hash-format = "sha256"
 
 [[files]]
 file = "config/artifacts/general.toml"
 hash = "b73793e634d1a441c12ed1c3d02ec074b2f19a24766512f78ff0b9d83cf9768b"
+hash-format = "sha256"
 
 [[files]]
 file = "config/artifacts/items.toml"
 hash = "4ad2b5325a9ddd32792b0cca532ab88914ae0c85aef8f5f56db8f5e75609bc28"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/apothic_attributes/armor_pierce.json"
 hash = "6a50a28a3820a8085fb2d43b0b3ba718ff8d9e0df9800e855d540c3c7a82d862"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/apothic_attributes/armor_shred.json"
 hash = "803b5a64c395b01f6efd12222624c7422cc548890c74d62f105daa670500e438"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/apothic_attributes/arrow_damage.json"
 hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/apothic_attributes/arrow_velocity.json"
 hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/apothic_attributes/cold_damage.json"
 hash = "6a50a28a3820a8085fb2d43b0b3ba718ff8d9e0df9800e855d540c3c7a82d862"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/apothic_attributes/crit_chance.json"
 hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/apothic_attributes/crit_damage.json"
 hash = "c53319e27427fef88d5df7db100e255158c6f088d53b67cc4c2a7f8d0a152693"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/apothic_attributes/current_hp_damage.json"
 hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/apothic_attributes/dodge_chance.json"
 hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/apothic_attributes/draw_speed.json"
 hash = "bb3d3e9c91455de6702c80400f82cd48760dd76ea9e71498ea4939c675e3b0f4"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/apothic_attributes/experience_gained.json"
 hash = "6a50a28a3820a8085fb2d43b0b3ba718ff8d9e0df9800e855d540c3c7a82d862"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/apothic_attributes/fire_damage.json"
 hash = "6a50a28a3820a8085fb2d43b0b3ba718ff8d9e0df9800e855d540c3c7a82d862"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/apothic_attributes/ghost_health.json"
 hash = "6a50a28a3820a8085fb2d43b0b3ba718ff8d9e0df9800e855d540c3c7a82d862"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/apothic_attributes/healing_received.json"
 hash = "6a50a28a3820a8085fb2d43b0b3ba718ff8d9e0df9800e855d540c3c7a82d862"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/apothic_attributes/life_steal.json"
 hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/apothic_attributes/mining_speed.json"
 hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/apothic_attributes/overheal.json"
 hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/apothic_attributes/projectile_damage.json"
 hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/apothic_attributes/prot_pierce.json"
 hash = "a34b1473712893aa4dd1a7ae1a7a0a6faf7232e546e1c112871054694c8fed35"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/apothic_attributes/prot_shred.json"
 hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/artifacts/generic.attack_burning_duration.json"
 hash = "2b35471191429cb7b18be98f70f23a3ea36ddf0d984a5a3f6a492ce3b3a1dba5"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/artifacts/generic.drinking_speed.json"
 hash = "ea105c9bb954b8cc9e60749b9a304a1ff80fa0c80873099c569e94c6ea5d6c67"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/artifacts/generic.eating_speed.json"
 hash = "ea105c9bb954b8cc9e60749b9a304a1ff80fa0c80873099c569e94c6ea5d6c67"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/artifacts/generic.flatulence.json"
 hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/artifacts/generic.invincibility_ticks.json"
 hash = "f2b86540287515290388f49a96e00e5e9ae90abe7332b9beeb44870d0e30c206"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/artifacts/generic.mount_speed.json"
 hash = "c568f31255bb84ce497127463bdeaa91d597a4336320d84bf669e630ccf169ea"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/artifacts/generic.movement_speed_on_snow.json"
 hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/artifacts/generic.slip_resistance.json"
 hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/artifacts/generic.sprinting_speed.json"
 hash = "c568f31255bb84ce497127463bdeaa91d597a4336320d84bf669e630ccf169ea"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/artifacts/generic.sprinting_step_height.json"
 hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/artifacts/player.entity_experience.json"
 hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/artifacts/player.villager_reputation.json"
 hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/block_factorys_bosses/roll_count.json"
 hash = "3248ed3164c669c85abf5667762b6f175653169a24bbbcec3f17f4fe56bb78d8"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/cataclysm/additional_critical_damage.json"
 hash = "2e6ad079bdd14db3412092f91245b2cf6f73a86eecc71f17e7cb1a9c8558131e"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/cataclysm/charge_time.json"
 hash = "ed4ce7e552f749258cbaf28f9d52eeb79fc26f6fd632d91e852f980ce3685343"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/cataclysm/eat_speed.json"
 hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/cataclysm/nature_heal.json"
 hash = "753bdbb0cff81ca77562a88ebcda6ae1c633d0042a12f2f9ec016a966c6ee6c7"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/eternal_starlight/generic.enemy_follow_range_multiplier.json"
 hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/eternal_starlight/generic.ether_resistance.json"
 hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/eternal_starlight/generic.fire_resistance.json"
 hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/eternal_starlight/generic.heal_multiplier.json"
 hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/eternal_starlight/generic.meteor_counterattack_chance.json"
 hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/eternal_starlight/generic.thrown_potion_distance.json"
 hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/eternal_starlight/player.fog_vision.json"
 hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.armor.json"
 hash = "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.armor_toughness.json"
 hash = "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.attack_damage.json"
 hash = "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.attack_knockback.json"
 hash = "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.attack_speed.json"
 hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.burning_time.json"
 hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.explosion_knockback_resistance.json"
 hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.fall_damage_multiplier.json"
 hash = "6217856e9bb2355a468bbe03fe24bc97bae91f8deb54e9df42f8a4021cde99e6"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.flying_speed.json"
 hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.follow_range.json"
 hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.gravity.json"
 hash = "84207d0866413a367d92222bd193912a418615f5eb9da342057bafec30173a79"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.jump_strength.json"
 hash = "220b18479d9b6497fc95e3b2ffcca5014d93eca33153fab8f343151c9a553bde"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.knockback_resistance.json"
 hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.luck.json"
 hash = "6bce4756f23cedf273e963254625fa594a32208f99de05db1abd1e77ec671372"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.max_absorption.json"
 hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.max_health.json"
 hash = "9d0ae1c8fda340e80aac17df9999ec1e9c7396a2327f63a40ea8006991201305"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.movement_efficiency.json"
 hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.movement_speed.json"
 hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.oxygen_bonus.json"
 hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.safe_fall_distance.json"
 hash = "6bce4756f23cedf273e963254625fa594a32208f99de05db1abd1e77ec671372"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.scale.json"
 hash = "0e28210686e7f216d46ba0fee2508c263c7c39e26fb6d8380404789d3185e73a"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.step_height.json"
 hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/generic.water_movement_efficiency.json"
 hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/player.block_break_speed.json"
 hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/player.block_interaction_range.json"
 hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/player.entity_interaction_range.json"
 hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/player.mining_efficiency.json"
 hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/player.sneaking_speed.json"
 hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/player.submerged_mining_speed.json"
 hash = "f874427dd6754eff702ef41fd35649493094ddd0c79e01623a2cc9ccfe8ce8d7"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/player.sweeping_damage_ratio.json"
 hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/minecraft/zombie.spawn_reinforcements.json"
 hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/neoforge/nametag_distance.json"
 hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/neoforge/swim_speed.json"
 hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/sable/player.sub_level_punch_cooldown.json"
 hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/sable/player.sub_level_punch_strength.json"
 hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+hash-format = "sha256"
 
 [[files]]
 file = "config/attributefix/toxony/generic.effect_reduction.json"
 hash = "6bce4756f23cedf273e963254625fa594a32208f99de05db1abd1e77ec671372"
+hash-format = "sha256"
 
 [[files]]
 file = "config/bakery-common.toml"
 hash = "4d5bce6ceb2c092e593b9d1f2c83dbe848f84bb0fd8cc2eaa16792653f144d2e"
+hash-format = "sha256"
 
 [[files]]
 file = "config/better_contraption_diagram-client.toml"
 hash = "cc90700fe6bd19206f32b9388fd98dbc7b1b0261f380931791fe46158227e9b6"
+hash-format = "sha256"
 
 [[files]]
 file = "config/block_factorys_bosses-client.toml"
 hash = "1ff86fe2d701ae9ee1cd775c077b9f6edb6184144c3505ffc6312f3d71e9658c"
+hash-format = "sha256"
 
 [[files]]
 file = "config/bosses_of_mass_destruction.json5"
 hash = "7564bd719243a64b1d00424eb4602b85415e578905de5a9587f5f10ff2427d1f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/bosses_rise_config.client.toml"
 hash = "01798d134f654511347da8111ffa58a9aae6e58940d20079c6fca140288bba2f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/bosses_rise_config.toml"
 hash = "18bb9749f794217affd192d1f16761e40b701bb7772ed00ae73bd419b3d9daaa"
+hash-format = "sha256"
 
 [[files]]
 file = "config/camping-common.toml"
 hash = "db88673b5abbc8610a672022ce7f0c2ac4fd448488f054bffbe991d3baa4e9c6"
+hash-format = "sha256"
 
 [[files]]
 file = "config/carryon-client.toml"
 hash = "865a366143df5f4d92941058c823ea48deb8445f6444b45e870331b16a444f0f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/carryon-common.toml"
 hash = "80f73b76cea4c7947c0a750b9567b0af2f905bc32d310beaae4cdc63efcc473b"
+hash-format = "sha256"
 
 [[files]]
 file = "config/cataclysm-client-1.toml.bak"
 hash = "d0d46d14ad1317e3c4a113818f01fa8f8cf40546a882c649992d1a8f43583d7a"
+hash-format = "sha256"
 
 [[files]]
 file = "config/cataclysm-client.toml"
 hash = "d0d46d14ad1317e3c4a113818f01fa8f8cf40546a882c649992d1a8f43583d7a"
+hash-format = "sha256"
 
 [[files]]
 file = "config/cataclysm-common.toml"
 hash = "61926b9ce81d6d44ac25e367b67e5642235fa026e6dddd6be54e0c2965570cc7"
+hash-format = "sha256"
 
 [[files]]
 file = "config/chunky/config.json"
 hash = "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8"
+hash-format = "sha256"
 
 [[files]]
 file = "config/citadel-common.toml"
 hash = "6cade6912a3873af0b297eb2da7ffa4bf5bac23f5ccfe9511aea9f5755745758"
+hash-format = "sha256"
 
 [[files]]
 file = "config/copycats-client.toml"
 hash = "381f51308cca7e8aaa1aebb9253a6be686f74ebc70d4da39dd7750d2ca2e9598"
+hash-format = "sha256"
 
 [[files]]
 file = "config/copycats-common.toml"
 hash = "4554d0df9a25e4f58c07df938806bb435fa2556263b60537bcd8f3f3cd28f1c3"
+hash-format = "sha256"
 
 [[files]]
 file = "config/copycats-server.toml"
 hash = "3a2e328d298b0ef379673beffa566eda2d92b4f1d0e00425573b59f0ea66e646"
+hash-format = "sha256"
 
 [[files]]
 file = "config/corpse-server.toml"
 hash = "806dc2002f95b1bcd16dec843051abc513576a1986ea1931d8c2cc82aef201c7"
+hash-format = "sha256"
 
 [[files]]
 file = "config/corpsecurioscompat-common.toml"
 hash = "1af8c038af488d4d2f98afc93306cc97a3e7149100c184929980db642abbb89d"
+hash-format = "sha256"
 
 [[files]]
 file = "config/create-client-1.toml.bak"
 hash = "e20f6769fd946b918f24cfd54a422a599faa43394ee9a33012e645102a366da3"
+hash-format = "sha256"
 
 [[files]]
 file = "config/create-client.toml"
 hash = "1294948463b268551548b987c80e1b1fe63f5974ce1dd7de2a8954fa59d1d7c3"
+hash-format = "sha256"
 
 [[files]]
 file = "config/create-common.toml"
 hash = "2e77b1d93b40ce3f381ad7eb2a9e6d7148de917518be5c2616939a4369c4b140"
+hash-format = "sha256"
 
 [[files]]
 file = "config/create-server.toml"
 hash = "36216a05f3ed63106ba587c8c24ed6315385829e7f3dae695dcf545aba41a270"
+hash-format = "sha256"
 
 [[files]]
 file = "config/create_connected-common-1.toml.bak"
 hash = "12bf1303e43aa7d076e09dfd281b0549872275e1fed89dad2a58225fa6124a4e"
+hash-format = "sha256"
 
 [[files]]
 file = "config/create_connected-common.toml"
 hash = "444f3af7dfe0a60933195afad8263b021f213788de537009f19c73ff6294008c"
+hash-format = "sha256"
 
 [[files]]
 file = "config/create_connected-server.toml"
 hash = "c2d7ef373f19e1912416f250252e986cd8d8f2056cb6b24bd0dcb5daf67f4699"
+hash-format = "sha256"
 
 [[files]]
 file = "config/createbigcannons-client-1.toml.bak"
 hash = "dd1fabf921549ecaf23fc0cdb5eee8ab766c963671693dc29e5402bb2b4baf83"
+hash-format = "sha256"
 
 [[files]]
 file = "config/createbigcannons-client.toml"
 hash = "dd1fabf921549ecaf23fc0cdb5eee8ab766c963671693dc29e5402bb2b4baf83"
+hash-format = "sha256"
 
 [[files]]
 file = "config/createbigcannons-server.toml"
 hash = "ffa79d44e4dc4407cebb841058b5fde911566fd5c0d0b8869f1374e254eb98ca"
+hash-format = "sha256"
 
 [[files]]
 file = "config/createdieselgenerators-client.toml"
 hash = "2f1d8f05b215da49383ae8a04ffadcb12202830a6cb2fbada26caaed9ce35dec"
+hash-format = "sha256"
 
 [[files]]
 file = "config/createdieselgenerators-common.toml"
 hash = "9745e0b82765ee9ac86c4340a941e1f26c10b2da19296928d99169fc36dfea1a"
+hash-format = "sha256"
 
 [[files]]
 file = "config/createdieselgenerators-server.toml"
 hash = "f1e91d363fb7320dcd16e9562cbe89af6acdf43172611e5e70c432075aa3b81c"
+hash-format = "sha256"
 
 [[files]]
 file = "config/createpropulsion-client.toml"
 hash = "3361b4b420e01f1b30ee3b753853c70409f9d71175bc58e407f9da1c61efa6c9"
+hash-format = "sha256"
 
 [[files]]
 file = "config/createpropulsion-common.toml"
 hash = "062fdebbefd78a3a7bd6f1c3a9a25e8744ea875215d44f769f78691cad0cdb37"
+hash-format = "sha256"
 
 [[files]]
 file = "config/createpropulsionsimulated-server.toml"
 hash = "81c53684b90098eec72b4eef0fc48867b78f0cfa7daaa5bac90a3d87712dc85f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/createredstonelinkgui-common-1.toml.bak"
 hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
+hash-format = "sha256"
 
 [[files]]
 file = "config/createredstonelinkgui-common.toml"
 hash = "986988b85964dc79d7e87a6e03f1e8dbb1b26c5350583e57e181560da2cd72c9"
+hash-format = "sha256"
 
 [[files]]
 file = "config/createtweakedcontrollers-client.toml"
 hash = "29a574cda8c1958ee8a4bcc370a6317acf5406ff3e07ed4b821ecc4f5134cc9f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/crittersandcompanions-common.toml"
 hash = "aeeb856edf79e4bcd57772448f5aa1a3c6328c80ca6809efdd827382e9befa67"
+hash-format = "sha256"
 
 [[files]]
 file = "config/curios-client.toml"
 hash = "8af475d222d452c40b548db89c8956f3e4d1e2aaf729464e3065f029936b3e0d"
+hash-format = "sha256"
 
 [[files]]
 file = "config/curios-common.toml"
 hash = "9f00a6b9904cf63a36c0c72f8346642962d538aaa78b59943b9de60dda82e6d0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/curios-server.toml"
 hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
+hash-format = "sha256"
 
 [[files]]
 file = "config/debugstickusage-common.toml"
 hash = "92b278fbe9695edddd6612becd91a9b12f347000568a8353e1346c322ea1950b"
+hash-format = "sha256"
 
 [[files]]
 file = "config/e4mc/e4mc.toml"
 hash = "3967d3b931472a818bdb8430414c324f40f2441132fafc029fef95f89507cc8e"
+hash-format = "sha256"
 
 [[files]]
 file = "config/effortless-client.toml"
 hash = "0409912dfb180333998d52195b3ca10b10f579bdff61b9a3ff347b25e81f6f67"
+hash-format = "sha256"
 
 [[files]]
 file = "config/effortless.toml"
 hash = "dc9dd30803eda73adc8a1407c2a6cfd2ca17a615b90148e069601891b857b64a"
+hash-format = "sha256"
 
 [[files]]
 file = "config/enchantmentdisabler/config.toml"
 hash = "eaf7e20521380c0bb2b3ca6213da15aa2b569f3a9dedfa280f9b8069cd073c58"
+hash-format = "sha256"
 
 [[files]]
 file = "config/eternal_starlight.json"
 hash = "7c25ded634aeb8f6b4e843b61dc0c349277570d60f073e8a17df5b703c205ce7"
+hash-format = "sha256"
 
 [[files]]
 file = "config/farm_and_charm-common.toml"
 hash = "da28fa1644961041bdcf36405f79b7cd40eee9bd37af07fdc3cf39c1525dd040"
+hash-format = "sha256"
 
 [[files]]
 file = "config/farmersdelight-client-1.toml.bak"
 hash = "0aef81f57e2afd3906cf175407fa0725c3186eae76f0708a87454eaa57c9d72c"
+hash-format = "sha256"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
 hash = "a8cdc0376674d522d92d977cac5800d00c6f70ea62ea83dea59595fb232b8e3e"
+hash-format = "sha256"
 
 [[files]]
 file = "config/farmersdelight-common-1.toml.bak"
 hash = "c834c382b3f43f6cc98e1bdcd9d96ed8a83984653215c4e4c45a44098a4a738e"
+hash-format = "sha256"
 
 [[files]]
 file = "config/farmersdelight-common.toml"
 hash = "54663bc8a96e5db077e33312aba1b5a16c462f080e3b8c6fefabd4f586df9090"
+hash-format = "sha256"
 
 [[files]]
 file = "config/fastbrush-common.toml"
 hash = "d6ccc83591b03aed14d0e5d7baf18169455f1b1b6128054c3d5b52fb1af82852"
+hash-format = "sha256"
 
 [[files]]
 file = "config/fdlib/fdlib_client.json"
 hash = "fee032c43c30c3a4cfaa26736c3c719a9baab0badaa6ed8670353670b4999074"
+hash-format = "sha256"
 
 [[files]]
 file = "config/ferritecore-mixin.toml"
 hash = "d1403e0740a32154a671d919d03674b27168b3d37353a5c1e365c7069808f920"
+hash-format = "sha256"
 
 [[files]]
 file = "config/flywheel-client.toml"
 hash = "9b9525f6baadc8312819ae21ad8688b20fb887e0e2bec4bceece4cbb296196b8"
+hash-format = "sha256"
 
 [[files]]
 file = "config/fml.toml"
 hash = "cc59fb1039726fda3ab1eb69b06d9b9aebb7496604ea579cfb735bc5377e7825"
+hash-format = "sha256"
 
 [[files]]
 file = "config/friendsandfoes.json"
 hash = "56367d64e53853bba8881e9e09ec9425cc15e482ea49f9b2bf658b43e18f63cf"
+hash-format = "sha256"
 
 [[files]]
 file = "config/fzzy_config/keybinds.toml"
 hash = "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/herbalbrews-common.toml"
 hash = "2885a870b53534c8f8d3c580973a1fee8a303e7919b482b7ccf946bb6822d6ba"
+hash-format = "sha256"
 
 [[files]]
 file = "config/immersive_paintings/client_config.toml"
 hash = "b8812f5931eedf4c441b9d15e2f3ae0ed33332ce52c9f28efc0a08453f50e0bc"
+hash-format = "sha256"
 
 [[files]]
 file = "config/immersive_paintings/common_config.toml"
 hash = "952032c00e3e37dc8193ba24b247ca1066e532186a7cde002c7538cde2b29958"
+hash-format = "sha256"
 
 [[files]]
 file = "config/iris-excluded.json"
 hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
+hash-format = "sha256"
 
 [[files]]
 file = "config/iris.properties"
 hash = "6778edde75500e9dc5426f60ef90ccbb53beb12a2fec2a24525c44457a21bd47"
+hash-format = "sha256"
 
 [[files]]
 file = "config/irisflw-client.toml"
 hash = "e3998cb0f9acbc3e5654e86194dbdeb5c86276da645b977f71a5f9954322b7f6"
+hash-format = "sha256"
 
 [[files]]
 file = "config/jade/hide-blocks.json"
 hash = "309df4ae96864c19eae41b646d58497c85a73b1fc3c584e772ef4d5822794baa"
+hash-format = "sha256"
 
 [[files]]
 file = "config/jade/hide-entities.json"
 hash = "3741bb54a4535fb5a00fb0ee1f4386f3dd17834aebdf9e89c21fcd3307109709"
+hash-format = "sha256"
 
 [[files]]
 file = "config/jade/jade.json"
 hash = "f9f68a1557cdfab8394d2f4b54a2756d96451dcdddea4f5e04cb912b516ffa05"
+hash-format = "sha256"
 
 [[files]]
 file = "config/jade/plugins.json"
 hash = "040770858d2c0fc909de986e515b11ef9aeac5818cd65a32e27563c047e21f0d"
+hash-format = "sha256"
 
 [[files]]
 file = "config/jade/sort-order.json"
 hash = "795facb77386030f68757100c7e4eb31fcdb9f6497af80a68748d8525a23ef32"
+hash-format = "sha256"
 
 [[files]]
 file = "config/jei-server.toml"
 hash = "702acd04d99445bce659d04fcc488e1a98c8a803983c31ae262b0f3a47fdc8d3"
+hash-format = "sha256"
 
 [[files]]
 file = "config/jei/blacklist.json"
 hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
+hash-format = "sha256"
 
 [[files]]
 file = "config/jei/ingredient-list-mod-sort-order.ini"
 hash = "2a3b0590ce9b652641597ff26001d1b124cf38b1b5ae10aa4d4ada7797dbb538"
+hash-format = "sha256"
 
 [[files]]
 file = "config/jei/ingredient-list-type-sort-order.ini"
 hash = "9be9f5ca14028eda8df857922eea736a3d1e76a85661ba90edae2682eeb0b502"
+hash-format = "sha256"
 
 [[files]]
 file = "config/jei/jei-client.ini"
 hash = "f6841387ba118885299e6fe6574daaa62ad5adcf4e73f851ec2e9f8977ea066d"
+hash-format = "sha256"
 
 [[files]]
 file = "config/jei/jei-colors.ini"
 hash = "755f199a3868224bdccb2a8ffd8f1a4eb2d96140757f444ba31f8d677a66034f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/jei/jei-debug.ini"
 hash = "960b16c7af6d62bbe7b58fb52216a8a15771bddecbeefab49a8614b7ca86dcbd"
+hash-format = "sha256"
 
 [[files]]
 file = "config/jei/jei-mod-id-format.ini"
 hash = "6a91c09d1cabc1980d90ab102a03ec58c0551213ab16a459b599d768b334d054"
+hash-format = "sha256"
 
 [[files]]
 file = "config/jei/recipe-category-sort-order.ini"
 hash = "3a313e25d922085c7f38212a36cdda0c0c5832663e98b4ae837b46c408e8de97"
+hash-format = "sha256"
 
 [[files]]
 file = "config/jei/world/local/TEST_BED__1/lookupHistory.json"
 hash = "2d467ac319d4c9236dadf66c88306fb4adad0e16090a911e4670d496a5d132eb"
+hash-format = "sha256"
 
 [[files]]
 file = "config/jeresources-common.toml"
 hash = "b8e340097e9b479a5d66593f01c1c84a8a8fdc1ed960eccb11676ee7612537e2"
+hash-format = "sha256"
 
 [[files]]
 file = "config/letmedespawn.json"
 hash = "6af411644e22ede34383135509cb96b2a636d8ed45494b28976514a95537105e"
+hash-format = "sha256"
 
 [[files]]
 file = "config/lootr-client.toml"
 hash = "4da5bc00c2cc7db774e16f6905929303bfca802367d49133ba9742a6330238ad"
+hash-format = "sha256"
 
 [[files]]
 file = "config/lootr-common.toml"
 hash = "cb848383f0abff383a96a6cbf59bb91135cce38cb71711f3ffe5baca20fabf9a"
+hash-format = "sha256"
 
 [[files]]
 file = "config/mcef/mcef.properties"
 hash = "23a2e31e838215cc9f7ea2228850a9b0795ea429d2b56625c21cff2c2352e1cd"
+hash-format = "sha256"
 
 [[files]]
 file = "config/modernfix-common.toml"
 hash = "72ca2bcea2a9946a3a54842f14eff6f7b47d8fc96ef497c1b56406643b153fd7"
+hash-format = "sha256"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
 hash = "32bbaa6f573b612b92653fc2814365cd8aa423d39fcab4fa5dcfcb5f31121874"
+hash-format = "sha256"
 
 [[files]]
 file = "config/moonlight-client.toml"
 hash = "3f252fefef0345f9aa8a8d3b7eff02f045b8bf565329eeba9ec50c7989a63457"
+hash-format = "sha256"
 
 [[files]]
 file = "config/moonlight-common.toml"
 hash = "a6d5e783dc1469e925d4cf62f17a94ee2dff4ff025d9ed9e61b129581019cdf3"
+hash-format = "sha256"
 
 [[files]]
 file = "config/moremobgriefingoptions-server.toml"
 hash = "01c32ea6e6744ac19ee3d3c6514f42d092c6ff3798d7e18c45524c2aa2f92b47"
+hash-format = "sha256"
 
 [[files]]
 file = "config/mowziesmobs-client.toml"
 hash = "06947297f3c51ce24601dca44f19e89bc2aac5c0aadc2cb40eb30ade4f2194c5"
+hash-format = "sha256"
 
 [[files]]
 file = "config/mowziesmobs-common.toml"
 hash = "0bb285aebae71e1711258b0e80c49e9e23ea68b9c86386d192f2c9274aceff1e"
+hash-format = "sha256"
 
 [[files]]
 file = "config/necronomicon.json5"
 hash = "f97fc5ae7dd7d312e86ecddf2e4491fee3e3a16b7a26cbb3aa078fdd3255c4df"
+hash-format = "sha256"
 
 [[files]]
 file = "config/neoforge-client.toml"
 hash = "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/neoforge-common.toml"
 hash = "fe878a2717a145cd890621eac5b3be1e1fd656f7ff9abc6e8d53f670d37474c4"
+hash-format = "sha256"
 
 [[files]]
 file = "config/neoforge-server.toml"
 hash = "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/offroad-server.toml"
 hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
+hash-format = "sha256"
 
 [[files]]
 file = "config/patchouli-client.toml"
 hash = "d9a6d7cadb6d473cf087602d9866840d2bb7f2c16915267eb3f6fbf68d5d774d"
+hash-format = "sha256"
 
 [[files]]
 file = "config/pingwheel.json"
 hash = "6878009a9f7ca2309feb78f6884556493b6752232f7f87e12901dbb6946ab5ea"
+hash-format = "sha256"
 
 [[files]]
 file = "config/pingwheel.server.json"
 hash = "821d5d12d0c096996c82d1a65349ac803adffcc25b89420a146c727fb92b381a"
+hash-format = "sha256"
 
 [[files]]
 file = "config/placebo.cfg"
 hash = "eb7e9906d126543f03c2257ca98efa4b845d1e7479dc8b069a12b194c86debcf"
+hash-format = "sha256"
 
 [[files]]
 file = "config/ponder-client.toml"
 hash = "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba"
+hash-format = "sha256"
 
 [[files]]
 file = "config/quark-common-1.toml.bak"
 hash = "ffddeae2d87ad8ec0b93d9c949b5187744eebdf1390d1697babf0f5424461a5f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/quark-common.toml"
 hash = "516972df3a855fc77c746ea145f0c30938a997289fd7db43072a95b9bd5085ef"
+hash-format = "sha256"
 
 [[files]]
 file = "config/relics.yaml"
 hash = "3a06e656323ddfd8221469c3aebf0849e65638aa886d71ceb4cbf9e023b9787d"
+hash-format = "sha256"
 
 [[files]]
 file = "config/ritchiesprojectilelib-server.toml"
 hash = "793c05c7f9975032f536f7b9702a4f892b8beb31e641af1f12ee9c96aed4d013"
+hash-format = "sha256"
 
 [[files]]
 file = "config/sable-client-1.toml.bak"
 hash = "0abc8a8f2ce730e440521d4d3d2cb45ec475e9d5a0e01e17e74cfbd63a0bd26b"
+hash-format = "sha256"
 
 [[files]]
 file = "config/sable-client-2.toml.bak"
 hash = "6bf304a56470c5a028877c63a6304f831f62b2fa0259aa850a4266bcc1fb387a"
+hash-format = "sha256"
 
 [[files]]
 file = "config/sable-client-3.toml.bak"
 hash = "0abc8a8f2ce730e440521d4d3d2cb45ec475e9d5a0e01e17e74cfbd63a0bd26b"
+hash-format = "sha256"
 
 [[files]]
 file = "config/sable-client.toml"
 hash = "6bf304a56470c5a028877c63a6304f831f62b2fa0259aa850a4266bcc1fb387a"
+hash-format = "sha256"
 
 [[files]]
 file = "config/sable-common-1.toml.bak"
 hash = "ff85fe8e0e93691961200fb4c8e910b44a99c6832a17d2ad564ed39ec3073713"
+hash-format = "sha256"
 
 [[files]]
 file = "config/sable-common.toml"
 hash = "ff85fe8e0e93691961200fb4c8e910b44a99c6832a17d2ad564ed39ec3073713"
+hash-format = "sha256"
 
 [[files]]
 file = "config/sablejade-client.toml"
 hash = "30611be78edf1167f0f07f0ec9b68e41f4a7a2cf75b606b6151e369f5ac5ec48"
+hash-format = "sha256"
 
 [[files]]
 file = "config/saturn-optimizations.toml"
 hash = "4e71aa46661b461100c7f71fc134213a167ab2b2c9fc5d8f20d46feeb48077b6"
+hash-format = "sha256"
 
 [[files]]
 file = "config/simplybows/config.toml"
 hash = "57d3b970f8502871a518de15056eb12c98c6dcf30c47d383eb6e8e2a3205d71e"
+hash-format = "sha256"
 
 [[files]]
 file = "config/simplyswords/gem_powers.toml"
 hash = "449c900fea6dc649c3860ff4ca7757ace36e43d980105683a0bff933423b9ae4"
+hash-format = "sha256"
 
 [[files]]
 file = "config/simplyswords/general.toml"
 hash = "88569b10e84b528d85d61480e64d1152027582d5924b020afa13ace1ad4db6c2"
+hash-format = "sha256"
 
 [[files]]
 file = "config/simplyswords/loot.toml"
 hash = "426f8dc0443fb52bd1d4f2da8b32543fa2c89bbe9a1ab8eaa8a694a787aa06f4"
+hash-format = "sha256"
 
 [[files]]
 file = "config/simplyswords/status_effects.toml"
 hash = "f2705139bcac22bd00c2949cbee453f75f0df1f339b70cc1dfa211c246493e60"
+hash-format = "sha256"
 
 [[files]]
 file = "config/simplyswords/unique_effects.toml"
 hash = "7b4cec95c759a9fc0a527b65f84053424acd5b3fb1d4d8871852dc1f4f4ade41"
+hash-format = "sha256"
 
 [[files]]
 file = "config/simplyswords/weapon_attributes.toml"
 hash = "568b26ff541d820ab708c9e3c9a44a182dde85462aed6bd145d07b47bd89d732"
+hash-format = "sha256"
 
 [[files]]
 file = "config/simplytooltips/config.toml"
 hash = "3e5b250f6fa5e4ffb246fd04e6dcffde1cbf4da77d424e9d88e115444427cb09"
+hash-format = "sha256"
 
 [[files]]
 file = "config/simulated-client-1.toml.bak"
 hash = "ae2634e6d32c7fb2e3cfe195f0d5c3a4bd2a1e073890d0abcc982065b41e8219"
+hash-format = "sha256"
 
 [[files]]
 file = "config/simulated-client.toml"
 hash = "ae2634e6d32c7fb2e3cfe195f0d5c3a4bd2a1e073890d0abcc982065b41e8219"
+hash-format = "sha256"
 
 [[files]]
 file = "config/simulated-server.toml"
 hash = "43f69b72502cfeb43e4b8584a1a8955120fcd25b31217ce199525127fd76e587"
+hash-format = "sha256"
 
 [[files]]
 file = "config/sliceanddice-client.toml"
 hash = "3a5b0f383352483c0afb34cad7800ab7757b70d0028e6edbdb4c67b1762b829d"
+hash-format = "sha256"
 
 [[files]]
 file = "config/sliceanddice-common.toml"
 hash = "8c17330d9f9804cd1540b0f442c7f7b7d1dbd3ccb3e22f6c4af222753ffd49ac"
+hash-format = "sha256"
 
 [[files]]
 file = "config/smarterfarmers-common.toml"
 hash = "33a98fc0b006ff59627134cf94fa1bad8714969f33da96553ce51e792851436f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/sodium-fingerprint.json"
 hash = "6e2ead703f17bbe5de0a48a609a617e2a8044d2f7e2772c464bca4c5241586e9"
+hash-format = "sha256"
 
 [[files]]
 file = "config/sodium-mixins.properties"
 hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
+hash-format = "sha256"
 
 [[files]]
 file = "config/sodium-options.json"
 hash = "44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/spark/config.json"
 hash = "992ba9f3a4a7ce3de112eb95575328956fdc3ce6781c455ebce7b23db7e7da42"
+hash-format = "sha256"
 
 [[files]]
 file = "config/spark/tmp-client/about.txt"
 hash = "d7514c0ddb6ae8611a281527bf04ca6cbcea1fa21758534fdcd08ed0f51c19c0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/spark/tmp/about.txt"
 hash = "d7514c0ddb6ae8611a281527bf04ca6cbcea1fa21758534fdcd08ed0f51c19c0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/sparsestructures.json5"
 hash = "75a830a8a005a44bbc21b51066d54558f6dd1fa61960e9fedd173ade24913725"
+hash-format = "sha256"
 
 [[files]]
 file = "config/ssrd-common.toml"
 hash = "69673c9006b5deb69f684151a8c33bb0167a1a7d1c9af49adac3a6d8f86238a8"
+hash-format = "sha256"
 
 [[files]]
 file = "config/supplementaries-client-1.toml.bak"
 hash = "5dc4c372f200b36e7256ac68db37839ff3b3636863fb9ff809b166b2ee2c6808"
+hash-format = "sha256"
 
 [[files]]
 file = "config/supplementaries-client.toml"
 hash = "5dc4c372f200b36e7256ac68db37839ff3b3636863fb9ff809b166b2ee2c6808"
+hash-format = "sha256"
 
 [[files]]
 file = "config/supplementaries-common.toml"
 hash = "4e54c0ee96c590d1f5a0087cf78f2d53b827ed3f6df97bedf291ebc466dd340c"
+hash-format = "sha256"
 
 [[files]]
 file = "config/tfmg-common.toml"
 hash = "0fb1f8830443bb25e8ee0dde81490b9f49151decd42bb9f5c109ec376f6bb4b0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/tfmg-server.toml"
 hash = "f0324f5a9542ea073b7005aa56cb598546f01c7b4e984eab707e5f8082e5fb69"
+hash-format = "sha256"
 
 [[files]]
 file = "config/the_bumblezone/bee_aggression.toml"
 hash = "8a4a1dc4ae91de0aee98878ecbcb75f04bcebd84f478e65d4c0e5039449a3acc"
+hash-format = "sha256"
 
 [[files]]
 file = "config/the_bumblezone/client.toml"
 hash = "bf0a1bb195fc833faaa368e817da0d8a9dd20aa499201169ab32ac3e7d415769"
+hash-format = "sha256"
 
 [[files]]
 file = "config/the_bumblezone/dimension.toml"
 hash = "bf651b4809d3d3f23221be4d2c0f05a3011e8aab83ab726e07a9867da13ac1f8"
+hash-format = "sha256"
 
 [[files]]
 file = "config/the_bumblezone/general.toml"
 hash = "58df7acf34e0f30654ae2e2ada706f58cab39893d7b5efa77c181ae3d813f8fe"
+hash-format = "sha256"
 
 [[files]]
 file = "config/the_bumblezone/mod_compatibility.toml"
 hash = "218925695e5db0654b018a60c684995241d9447fb92bbeea50b0d9ea62b8e2fe"
+hash-format = "sha256"
 
 [[files]]
 file = "config/the_bumblezone/worldgen.toml"
 hash = "966a526899953cf567988682f661917dffe358fcd51815866f840d9ca19bbef9"
+hash-format = "sha256"
 
 [[files]]
 file = "config/toxony-common.toml"
 hash = "362e9180d37600794cd4344db4315577177cb74e0b53847fd013358ca27e0643"
+hash-format = "sha256"
 
 [[files]]
 file = "config/vinery.toml"
 hash = "19912990f7f94b54ea5e3acd3eecb20e43f4005a13d1dbe929da5976b91e30b7"
+hash-format = "sha256"
 
 [[files]]
 file = "config/webdisplays_client-1.toml.bak"
 hash = "efac99bf60e770213515a9ca5b31a846f670c20ccb1ca61e50041c4efd1cf4f5"
+hash-format = "sha256"
 
 [[files]]
 file = "config/webdisplays_client.toml"
 hash = "3b4d49ab4f02a7ed2ccccedf8778d6bb1a081b8a32e1e61fc5e7cd91d56eda7f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/webdisplays_common-1.toml.bak"
 hash = "9433d076286912f82423d117eb4d78a8ec1508503242d510b35dbf22a7ff70f1"
+hash-format = "sha256"
 
 [[files]]
 file = "config/webdisplays_common.toml"
 hash = "a8638371103ba684bc213be597959bfcb5b83147467b3be6ff87047ee7114004"
+hash-format = "sha256"
 
 [[files]]
 file = "config/xaero/lib/client.cfg"
 hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
+hash-format = "sha256"
 
 [[files]]
 file = "config/xaero/lib/common.cfg"
 hash = "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
+hash-format = "sha256"
 
 [[files]]
 file = "config/xaero/lib/profiles/default.cfg"
 hash = "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
+hash-format = "sha256"
 
 [[files]]
 file = "config/xaero/lib/server_profiles/default.cfg"
 hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+hash-format = "sha256"
 
 [[files]]
 file = "config/xaero/minimap/client.cfg"
 hash = "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f"
+hash-format = "sha256"
 
 [[files]]
 file = "config/xaero/minimap/common.cfg"
 hash = "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
+hash-format = "sha256"
 
 [[files]]
 file = "config/xaero/minimap/default_radar_categories_client.json"
 hash = "a4c13e76500473fe8d555225022542d0ef89708c3d885e233dca15f91e437774"
+hash-format = "sha256"
 
 [[files]]
 file = "config/xaero/minimap/default_radar_categories_server.json"
 hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
+hash-format = "sha256"
 
 [[files]]
 file = "config/xaero/minimap/profiles/default.cfg"
 hash = "cd0f5c07b6be47c715189f615057a5fa5ed6b341e8c40bdb959bced012712d8d"
+hash-format = "sha256"
 
 [[files]]
 file = "config/xaero/minimap/profiles/entity_radar_categories/default.cfg.json"
 hash = "e7a547686726ce0684410462b8a897f892be6d2dc744e7c2d160c54609853fe4"
+hash-format = "sha256"
 
 [[files]]
 file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
 hash = "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6"
+hash-format = "sha256"
 
 [[files]]
 file = "config/xaero/minimap/server_profiles/default.cfg"
 hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+hash-format = "sha256"
 
 [[files]]
 file = "config/xaero/world-map/client.cfg"
 hash = "deece0fe0d29f2203a9699143a6209c451e91d7ecb799489c328b0d0fa31a90d"
+hash-format = "sha256"
 
 [[files]]
 file = "config/xaero/world-map/common.cfg"
 hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
+hash-format = "sha256"
 
 [[files]]
 file = "config/xaero/world-map/profiles/default.cfg"
 hash = "7b24c882801bcc7f0a8aedc625d419f661fa490fa0e9d5ebe39599a1ce2dcbd5"
+hash-format = "sha256"
 
 [[files]]
 file = "config/xaero/world-map/server_profiles/default.cfg"
 hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+hash-format = "sha256"
 
 [[files]]
 file = "config/xaerohud.txt"
 hash = "58c9270f258d0b224bb7d0f7c927544d5fbe5f1b8027c820e1e14ecbf48fb88c"
+hash-format = "sha256"
 
 [[files]]
 file = "config/xaeropatreon.txt"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+hash-format = "sha256"
 
 [[files]]
 file = "config/yacl.json5"
 hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
+hash-format = "sha256"
 
 [[files]]
 file = "config/zeta-common.toml"
 hash = "d985bfc68899c91aa642736400472f6ab876dedaaef4b8c31f38b52d48de633d"
+hash-format = "sha256"
 
 [[files]]
 file = "mods/AI-Improvements-1.21-0.5.3.pw.toml"
 hash = "f3a30ea298c8b77d6cb2ee7b3b8993c0e3b9720c7f73c0b86edc1e4d3435c39b"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/Almanac-1.21.1-2-neoforge-1.5.2.pw.toml"
 hash = "0952e15c43f0e7eecface326a9454af4eb620e383ea4d6792814991a685e95e8"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/AnvilNeverTooExpensive-neoforge-1.21+-1.2.1.pw.toml"
 hash = "f46e0e042014836cb075f172d52313dd4c804dfdda109df2b4123de6d9a440a1"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/BOMD-NeoForge-1.21-1.3.2.pw.toml"
 hash = "468d63e003a7c37dffa884014e75b0ff5cb152fa1edcefec72ac0fbf883a242e"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/CerbonsAPI-NeoForge-1.21-1.3.0.pw.toml"
 hash = "36d8d6b5d061557f3abed9edd7bc8e68dcf031b2825960baba2634c3551eab3c"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/Chunky-NeoForge-1.4.23.pw.toml"
 hash = "320107f5134d7fe1ba6099034f6a5f5f3145493cfa4cac350e90f8bf38962e42"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/Clumps-neoforge-1.21.1-19.0.0.1.pw.toml"
 hash = "6fe987aedbf54d3d41f653ff62502ab75b93f81634f59d2026157aaaa7d13eea"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/DistantHorizons-3.0.3-b-1.21.1-fabric-neoforge.pw.toml"
 hash = "307b9561bdb97c75b39a9a66d3b307a2b766d0285d72f210e999042873da8fd7"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/DungeonsArise-1.21.1-2.1.68-release.pw.toml"
 hash = "ade6cacd3c347cc03d827d0932e5629b08ec8bf35bb99fdf5c6c44e929492c7c"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/EternalNether-v21.1.3-1.21.1-NeoForge.pw.toml"
 hash = "fba45c2612f9b8df58554cbb89753fd603a383090bd0783ecba90ca68f10ca3a"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/Explorify v1.6.5.mod.pw.toml"
 hash = "eac4091d26f45e7c6758133659b31d32f4ced5d1dc3b6046c2498b9a9d7327fb"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/FarmersDelight-1.21.1-1.3.2.pw.toml"
 hash = "807ea196e89bb68c1e5c87d4a58f7b16ee971fe488e41f5b0e91a3ef6f593e49"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/Female-Gender-Mod-neoforge-1.21-3.2.2.pw.toml"
 hash = "a9fbdfe341e151aea55532a1a12df140a0b3320ce1e1d33e83e425e3d1fb54da"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/HellishTrials-neoforge-1.0.5.pw.toml"
 hash = "56c9c7bc1216e4831767ca73381e10e47852f24ee5f996645681418933f2b727"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/IllagerInvasion-v21.1.6-1.21.1-NeoForge.pw.toml"
 hash = "1f0dad98c124ae9835a481f1549c6cf4bdafe14ba7bd702f64006c04358fb7f2"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/Incendium_1.21.x_v5.4.4.pw.toml"
 hash = "3a6399adc36b7aebaf392f8d27763f04121e17ea723d532231be27a348ef4eb9"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/Jade-1.21.1-NeoForge-15.10.5.pw.toml"
 hash = "9e8ff4c43bff74c5f0bc3c754df95cbaaad6feac50604ff4c102e639f7ef9178"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/JadeAddons-1.21.1-NeoForge-6.1.0.pw.toml"
 hash = "3767e0ddcc2b0798a22c0ae648e095eb0ad4e42c42ceb7b71302cafbb52f178d"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/JustEnoughResources-NeoForge-1.21.1-1.6.0.17.pw.toml"
 hash = "ab66645de2c6ba0bed0cb4e73b9c93c196268dc2d0b697278fedd2ae21560748"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/L_Ender's Cataclysm 1.21.1-3.27.pw.toml"
 hash = "6107054841bbc0e1a4f79b4a96e6dd1ca6d0704ab01439d15d0007a5ae202211"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/L_Ender's Cataclysm 1.21.1-3.31.pw.toml"
 hash = "15f6381dd6fafff0c159c0777ff470b5893efca25e9e635f6f2df0febd8bcc98"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/MoogsEndStructures-1.21-2.0.3.pw.toml"
 hash = "1c10ef326ae25d2432b568cf25a3dae7c8043ee0204549cc9fd772567a2388c8"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/MoogsNetherStructures-1.21-3.0.0-alpha.2.pw.toml"
 hash = "beb9b975e3bef6e5e0151b7a71b4e1f114b4c62356efb5e5269fe56ab74679ec"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/MoogsSoaringStructures-1.21-2.1.2.pw.toml"
 hash = "6ffe3e4bbfeb96cead0fa43d1af9a1433389bee80956fac9b744538db624586f"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/MoogsVoyagerStructures-1.21-5.0.11.pw.toml"
 hash = "72844d7dc55269db2985b1c057028557530c9842d0736235785bb271568f9ae5"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/MoreMobGriefingOptions-1.21.1-3.0.1.pw.toml"
 hash = "f2443f64f2a9a5acc0de8b4469214d89d7c83ff0cc85b0574c6a23779b801022"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/Necronomicon-NeoForge-1.6.0+1.21.pw.toml"
 hash = "a2c6719730e6af32d6aa451ca75c5e48b5f2cfebed89c5414ebd3b9e6c4feb0b"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/Nullscape_1.21.x_v1.2.14.pw.toml"
 hash = "c5bd8bf701b4c5cb5c5f1e6e45b7e31946c3dc6c27e087699ae982eee0dadffa"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/OctoLib-NEOFORGE-0.6.2+1.21.pw.toml"
 hash = "09f8a599fee7f97391ecaf1f7465bf7a368a5a2318235b333069718451bc23cc"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/Patchouli-1.21.1-93-NEOFORGE.pw.toml"
 hash = "959529f74a7ad9359c63a239fce0b9191113c6d835d8a094ff64fd675c7b3347"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/Ping-Wheel-1.12.2-neoforge-1.21.1.pw.toml"
 hash = "247fe67bd880f86acedf362ce6366d5cc9e347dee0e697504f104de8e55c49e2"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/PuzzlesLib-v21.1.52-1.21.1-NeoForge.pw.toml"
 hash = "49d13c4da982c89d35f23c62b089eadcafee6ea476a560e8d8cf8ef5d43d7fc5"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/Quark-4.1-480.pw.toml"
 hash = "d157602d7dba7dc6d184bf5b79497f65dfbb33ad93422fbac73bd194f2265f9c"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/SimplyBows-neoforge-0.1.2.pw.toml"
 hash = "d0b1fe3246b4f9a5173126ef63595566b20b4463b258b2d214167ed054a5375e"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/SimplyTooltips-neoforge-0.1.3.pw.toml"
 hash = "f95252496efbc50ea121cdbfc3024c054c024d2e1b8bf9082280ee97c1232cc3"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/Veinminer-neoforge-3.1.2+mc1.21.1.pw.toml"
 hash = "db010bafefe818c711761087883f03f29310e879c706d3da9ef2198bc640c47f"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/Zeta-1.1-40.pw.toml"
 hash = "7e7a4b4e1209c08238e3747e8c3fa05fc3924638584774d17c037c4afeb324fc"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/adorablehamsterpets-3.6.0-1.21.1+neoforge.pw.toml"
 hash = "c52e25e0fe72979fad5fe768c655141e65b34938716ae9804690ebd337492aaa"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/aeronauticscompat-1.1.2.pw.toml"
 hash = "fc43ae751dc44b026fb78e6a63842eb268f169a50d72756fe509dfeba110a9f6"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/alexscaves-2.0.10.pw.toml"
 hash = "9c2aa6930b61a6eca35d0cf532f291f2ded0b21a7610eec3d5bb23afbed027a7"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/alexsmobs-1.22.17.pw.toml"
 hash = "453bdee9e703c8942e72c488e964425558faab59834a8845db4534d53f5ebef7"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/amendments-1.21-2.0.15-neoforge.pw.toml"
 hash = "f1a1901f0964eb69ebb859f88e22fb5b101c3e466ac15b28556513a96af0081d"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/apothic-attributes.pw.toml"
 hash = "8f5f05a72596ecc0dd11be483785c8a521e987dc2fe6d2fef212c2a382a0c779"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/architectury-13.0.8-neoforge.pw.toml"
 hash = "1099c4064f867acb37869ba0d0a8b1008578b175dfc1ae3b15a968ca77b2b716"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/artifacts-neoforge-13.2.1.pw.toml"
 hash = "34bb65ac143ae14f0048c29ae80e558044ac33631305025fc0e0cd2f22a29ec3"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/atlas-api.pw.toml"
 hash = "4d611e688a4c09c69c90b5070e54e9dc13510d26e156b8bd12907ccd10048537"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/attributefix-neoforge-1.21.1-21.1.3.pw.toml"
 hash = "987af0b05c10c0e7ac67b137dc2ebe77caba8b3043055d2eff4ebf151905536c"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/baguettelib-1.21.1-NeoForge-2.0.3.pw.toml"
 hash = "2fda9f1af709cd3434ec173f0dbfc92ecbebacc8ee275907465c68325e1be932"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/balm-neoforge-1.21.1-21.0.58.pw.toml"
 hash = "e3fcc19338d9482a009587a1db1dda42aa2212c243bf48e76310e285b1fec643"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/block_factorys_bosses-2.1.2-neo-1.21.1.pw.toml"
 hash = "4332bf8f81d309775dae5e4b027cf94f0308d37061e481211c8f502719563681"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/bookshelf-neoforge-1.21.1-21.1.81.pw.toml"
 hash = "201637bed3d4c63640cab631cf081f660de49b7c20bf031e32902b473350a0be"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/camping-neoforge-1.21.1-2.1.4.pw.toml"
 hash = "bf3ec313dbce4258b9e3751761611a5f9e5d2248404479f97b8a958f830df347"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/carryon-neoforge-1.21.1-2.2.4.4.pw.toml"
 hash = "d9a2a3eda132a9763094fc3bfdf1460ed6091e9b939603b9a3ffa51053cab57b"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/citadel-1.21.1-2.7.6.pw.toml"
 hash = "14098f22bab5c2827ae7050bfcb0dee49a4a3813dcea088c45d9eaefde15e56e"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/cloth-config-15.0.140-neoforge.pw.toml"
 hash = "82e7b14032ce614a6f2dc4ca816028631b1e338dec105917091b484d4122b657"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/copycats-3.0.4+mc.1.21.1-neoforge.pw.toml"
 hash = "fea93eaa5c1bd503fc8fe5e0d5829370721e33c00e931bf498fb536d554e36a7"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/coroutil-neoforge-1.21.0-1.3.8.pw.toml"
 hash = "a3a21133175cea1ae9c963be5b6c57e05758591fb776afe6dc462e21a219e5aa"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/corpse-neoforge-1.21.1-1.1.13.pw.toml"
 hash = "1ab99a6c8a54dab68cc4d74a8042f93f30dfb378771a236771430da9f51e215d"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/corpsecurioscompat-1.21.1-NeoForge-4.0.1.pw.toml"
 hash = "f0edc9a5bdd732aeeb5c33c41b773ddf4691f0e82a2847797ddc3a8cb6a617a7"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/create-1.21.1-6.0.10.pw.toml"
 hash = "504aa209ba1265d2febb1129da4c2afe519490e1afc6f3e3bab8c8de414a2303"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/create-aeronautics-bundled-1.21.1-1.2.1.pw.toml"
 hash = "e1ab60d7b0b39ea051e9b97acd17cf7ff1bbdbc613f89c04abb80f1952c99e5d"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/create-aeronautics-bundled-1.21.1-1.3.0.pw.toml"
 hash = "de893c58e64e3bf8d54a9a2eb7b3470f090731a04b32777f7e38326e66ba6312"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/create_connected-1.2.0-mc1.21.1.pw.toml"
 hash = "cac580bd585cc2675552eb9a3743e43dcb2396e831ec30547436dd9782e7c91e"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/create_connected-1.2.2-mc1.21.1.pw.toml"
 hash = "d1c0dd9fd836e186a24f4572a278a718e4748b1434df9ab0df15bee53c5fe62c"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/create_power_loader-2.0.5-mc1.21.1.pw.toml"
 hash = "a6995613eea4d0cee3e6504826d8d7adf0dd006e15f2e8fdfa4da99c467c8416"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/create_tweaked_controllers-1.21.1-1.2.7.pw.toml"
 hash = "b77f0e58ccea25529f5f446708b72343c223378816d76a625c6bd07779937a72"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/create_ultimate_factory-2.2.4-neoforge-1.21.1.pw.toml"
 hash = "667018ccd3d11d7ab9e76149c0d1c22fe33575442cc0e0e7db2425013a052b3c"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/createbigcannons-5.11.5+mc.1.21.1.pw.toml"
 hash = "184ffc976cbdfe2d0c8ff0f282284a062ae9e7f67e0859da980f8698b3c8133f"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/createbigcannons-5.11.6+mc.1.21.1.pw.toml"
 hash = "0411e868207eea972fdd19f4084ee50b92ef4cff51432434fd48f45df3e25fda"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/createdeco-2.1.3.pw.toml"
 hash = "ed493532da0cae6d3b4b1569670b83a4c05dd2b7f5be758acff74a13028f0adb"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/createdieselgenerators-1.21.1-1.3.12.pw.toml"
 hash = "15be8ff7ff3548bf6ae2163ff1388acf048b0122ffde60260784c97eccec2219"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/createdieselgenerators-1.21.1-1.3.13.pw.toml"
 hash = "99e821173515c410231cbb956abb059f9032b85870b5d0cdb8b295d75e2d2b3d"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/createpropulsion-1.1.4.pw.toml"
 hash = "13626066fdf131f89360cc184cbd7ee146734493e586268efcf9d58589d24205"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/createredstonelinkgui-1.21.1-1.3.0.pw.toml"
 hash = "0c3d1411889d9825ae67afc5166006e2981ff4bdc61cbb43f8a4a7f04ce7b572"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/createredstonelinkgui-1.21.1-1.4.1.pw.toml"
 hash = "79e4be1cc6ff41a9b0bc93a022f5c2dc5ff43cf76fc3b358ee5bb912565884c0"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/crittersandcompanions-neoforge-1.21.1-2.3.4.pw.toml"
 hash = "b4577bb44242216c7c5a0b1ca021915e439743d8fe4a2025eeeab512e81d0e64"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/curios-neoforge-9.5.1+1.21.1.pw.toml"
 hash = "71c78c3d2a3d92e89755886711feb2ec3ddb0bb416f1b5ea0286e8bcbb3a0fb0"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/debugstickusage-0.0.1-demo1.pw.toml"
 hash = "8104453da247e1d2572e968496c01c7f125517a39448f5101041dab1c2935481"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/disarmtripwire-1.0-SNAPSHOT(5).pw.toml"
 hash = "5f3639a0ad34327fa9c78c30aa62433b2026ac4b23b48fbe772f846241bac5a8"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/dungeons-and-taverns-ancient-city-overhaul-v2.pw.toml"
 hash = "1cb86a409aa4b88861f5f24b8b3c1c0513996d250dcdb4c68df60507c6953c61"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/dungeons-and-taverns-pillager-outpost-overhaul-v2.2.pw.toml"
 hash = "a9aefab3477eba1ceed559aca1aa8d661e0b95860e3c382bdc836217081de912"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/dungeons-and-taverns-stronghold-overhaul-v2.1.f.pw.toml"
 hash = "545f7f1270ad4694c15e82006b1c4d476c97636a5d8e869a53df17b6908c6b7d"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/dungeons-and-taverns-swamp-hut-overhaul-v2.pw.toml"
 hash = "bef80fcae1042279de392adbae7d77f2ffe70e2688ad791d84f51070071c2dcb"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/dungeons-and-taverns-v4.4.4.pw.toml"
 hash = "174ff4db81b804b51b80b415060149e25d1d564c309405afc2100a6c38f7beab"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/e4mc-neoforge-6.1.2.pw.toml"
 hash = "fa8e5d8663dbae0ad09f6c047f20606e3d51058bf5d45346ae7b4dd306a22275"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/easy_mob_spawn_control-1.2.0.pw.toml"
 hash = "cf66acd48ba11ac897c5896b29b3b8b232db5463ea32e282fddc0754ff6a574a"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/edf-remastered-5.0-beta4.pw.toml"
 hash = "d2827fcc2ee94259058f96a09feb703c26bead351c981e5b0c16a32979a3e36c"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/effortless-building.pw.toml"
 hash = "acca756841ee5e088eaec9474758e402247965f3adf6d7ccd612bb715aa836c9"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/enchantmentdisabler-3.4.3+1.21.1-neoforge.pw.toml"
 hash = "4aa9b3cc111c159fd1c060bf481d15b6e65e2b3bdb3b301a3b54bbceb4da1a41"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/eternalstarlight-0.8.1+1.21.1+neoforge.pw.toml"
 hash = "0bb506dc78fc04f0fe317394eee6305b184f87a17c67605d512ef77f4bb51c09"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/fastbrush-1.1.0.pw.toml"
 hash = "37374766e626c83f5f02c2faf43c28356499d56ce537105322919125e86a8e4b"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/fdbosses-3.1.0.3-1.21.1.pw.toml"
 hash = "4058f7e7e6fb4b5420a05641daf81b028df561061618ef88345feb69afbc09cf"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/fdlib-1.0.9-1.21.1.pw.toml"
 hash = "1b4964690eb2b4258fe0d74b8bdbb0b7465a0a6665e5a3500f96f74a7e1bdda0"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/ferritecore-7.0.3-neoforge.pw.toml"
 hash = "7d92efa1c6cc55bab650bc48af7fc2af75fa7f0b1f329ec8ba01bff22dc3d5b4"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/formations-1.0.4-neoforge-mc1.21.pw.toml"
 hash = "d3d1381b0a1966907515b37ea0cbe96bb5a9347d27adda3319a9637b79a54edc"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/formationsnether-1.0.5-mc1.21+.pw.toml"
 hash = "bf8c21ca706c00b694175b30a7bb0aff2a4d8c68259961e35e33930b32d8ef8d"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/formationsoverworld-1.0.5-mc1.21+.pw.toml"
 hash = "d22fdcd8334ef563e16cbd3815ee63a91044fa75bd1d4a1ff748fc364a63656d"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/friendsandfoes-neoforge-4.0.26+mc1.21.1.pw.toml"
 hash = "98150e987a6a493f548ccbf314f82ff9a38dc28d36110af254e628d7694ade83"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/fzzy_config-0.7.6+1.21+neoforge.pw.toml"
 hash = "3ab8298e279331c792d54ffeab9bf2a73aaf79379bccc85473bd5b196826c2c7"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/geckolib-neoforge-1.21.1-4.8.4.pw.toml"
 hash = "49c5595a966663b65eb4762d2076aaf2bc20f54c9c1c54a460a7f0f9b9ff2b2b"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/handcrafted-neoforge-1.21.1-4.0.3.pw.toml"
 hash = "3aa9d90317cf0105eef8adc992b814742051ea3db69b9a0703a9d11284478191"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/immersive_paintings-neoforge-1.21.1-0.7.8.pw.toml"
 hash = "6b66bfc8ffb53dd4b889838532c4c285a10854aadf7aae60f7d2fd1540a0cd85"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/irons-jewelry.pw.toml"
 hash = "42fc720ae8e49004d59c46ee3bfd0579b65048c06a51aa65883b114f71560dde"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/irons_lib-1.21.1-1.0.2.pw.toml"
 hash = "fa0589b403ad1a0f5e00d651ea9f9bf3a631e17182e2ffadae5c2031de725a6e"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/jei-1.21.1-neoforge-19.27.0.340.pw.toml"
 hash = "810f5921675325d798085c4c5d298644e351193c98c22bd2e96c9b675b9f08cf"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/kotlinforforge-5.11.0-all.pw.toml"
 hash = "0bfdf140ab70ea6aecfb8ec245693f78fbd9520b8070ec6257f665bd8eb61ba2"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/letmedespawn-1.21.x-neoforge-1.5.0.pw.toml"
 hash = "2182b3c8141bed204af8dc4b7509d77d61d17949c8bf46bafb9707c2c7ae5b36"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/lets-do-foundation.pw.toml"
 hash = "eede425f26764e520d80d6d76f132b450eab91b1c3ac642b62f2e613444a3818"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/letsdo-bakery-neoforge-2.1.6.pw.toml"
 hash = "f04aeebd61c608aa9c44577be87dcfba46e9b04a7fdd5bf4a483e4516b5f6f14"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/letsdo-brewery-neoforge-2.1.9.pw.toml"
 hash = "840d276bd5ebecf316d7a7e7d5ef7b11c0cec75398dd37134a92cdadacfaf325"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/letsdo-farm_and_charm-neoforge-1.1.22.pw.toml"
 hash = "1603f204906e4bc0a001e2fad89d6027ff656e5ec8c56770c67425f37f8da1bb"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/letsdo-herbalbrews-neoforge-1.1.3.pw.toml"
 hash = "48ca6e71b1d92c163a1154d1697ff0f067d9375908a68c0fa8afa279fc599bd4"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/letsdo-vinery-neoforge-1.5.3.pw.toml"
 hash = "979bbaea3ce529ccb737f346335e4ef834f2946bb12734a2494e9d6fe6580d42"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/lionfishapi-2.8.pw.toml"
 hash = "fad1ec44d97e0c73842ba97ba158aa472dcbcbebdaa3855d5d2c1beaa326779c"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/lionfishapi-3.0.pw.toml"
 hash = "0d40cd43ad1d00d8a615c343bf6eb9961dd7ac175b91e38a9e75deaf38613cef"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/lithium-neoforge-0.15.3+mc1.21.1.pw.toml"
 hash = "f8f6a43b721b31c78bb7693aedd1fa6dd7acc1efa0141efd0f8cddf8a91d7831"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/lootr-neoforge-1.21.1-1.11.37.120.pw.toml"
 hash = "c406deef72a833c2fafd3690b6d2fcfbeb72905b4324824bdb07358c095dde5e"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/mcef-neoforge-2.2.0-1.21.1.jar"
 hash = "564b339dd73f69f4f62b050627d184ed623d5d62ff33bf95e2d8c6322720c35c"
+hash-format = "sha256"
 
 [[files]]
 file = "mods/mcw-doors-1.1.5-mc1.21.1neoforge.pw.toml"
 hash = "02588d0636374d6d59ae9b05a420cfb514901de9e9cd2c27ebf7e937ed16eb4b"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/mcw-mcwfences-1.2.1-mc1.21.1neoforge.pw.toml"
 hash = "cbe81983f3d2b95b06b678da932fe7e0ffd7a94c24ffe48651468138258c5174"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/mcw-mcwpaths-1.1.1-mc1.21.1neoforge.pw.toml"
 hash = "3155b55aee33dff357f640b0a7b94aa969b9ab584345e4ac0844e1376ebabacc"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/mcw-mcwstairs-1.0.2-mc1.21.1neoforge.pw.toml"
 hash = "9778c8f0896599e59e8d555062dc6c314a520bf165fb07deffc1d289a453ae3c"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/mcw-mcwwindows-2.4.2-mc1.21.1neoforge.pw.toml"
 hash = "17018ce7296ae678d06d36c4d819968dc7f602debb91238a6e345e00d9515a1b"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/mcw-trapdoors-1.1.5-mc1.21.1neoforge.pw.toml"
 hash = "dde891648dea2fc0a4e458482f54d1e1edb3f63dc00c6b2071c5e087e89a0a47"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/medieval_buildings-1.21.1-1.1.1-neoforge.pw.toml"
 hash = "12dec096a86634ab4eb65c67a09b0782a0d8d87eb7e427884a240fa3b6acc24e"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/medieval_buildings_end_edition-1.21.1-1.0.4-neoforge.pw.toml"
 hash = "fdd5453a93d36059ee908435ae6ac9019b1064d9dfb72f2cd76915a9bedb9af3"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/medieval_buildings_nether_edition-1.21.1-1.0.2-neoforge.pw.toml"
 hash = "f6c25ddb742a88c350aa2d069206cb20677cc04e51f33f7f097d81acc048a7dd"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "f1fecbcbee6806a14efb3bd38ccf10166b48004967fbe72b6c31224e5e9fc5ea"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/modernfix-neoforge-5.27.11+mc1.21.1.pw.toml"
 hash = "4cbdd2ee221cfc82e225159b718e9396f5c24178355ea8555fa26dec2cec1080"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/moogs_structures-neoforge-1.21.1-alpha-3.0.0.pw.toml"
 hash = "bfd894a2c06540c39d20499f4a989dbb5898aa3c874f66cd111e8d248e29d6ca"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/moonlight-neoforge-1.21.1-3.0.14.pw.toml"
 hash = "e62441cc0f623aa0a31ffe2e8cf74ac7df77f5ab9bf86ad685732f0c06312860"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/moonlight-neoforge-1.21.1-3.0.17.pw.toml"
 hash = "5e52ad001ffe5efc2fbbbbcf8241b82dd7b2305d56486d10a5085809901f1eec"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/mowziesmobs-1.21.1-1.8.2.pw.toml"
 hash = "63aa7a7c94c44ddd88a1353c14e9864b9aa51c7a53a5062a25e37a5203c4ba63"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/nether-s-exoticism-1.21.1-1.2.9.pw.toml"
 hash = "fa0a7c85cd2eab52f7c9d7d8c2aec550233efab1c0fe35e79c3e3900630b7ec0"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/netherportalfix-neoforge-1.21.1-21.1.1.pw.toml"
 hash = "a2e05bc859eff2f269924930dfa12e88d9a0b222ea2496dc15aae2a68a80b59a"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/noisium-neoforge-2.3.0+mc1.21-1.21.1.pw.toml"
 hash = "d1859a0b546beee251932363f6c6494900888897e2204df508aec99c2a59dc4e"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/placebo.pw.toml"
 hash = "d94791108548d174758d587440c656f1a56884083fa3151bf90b515126482435"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/playing-cards-chips.pw.toml"
 hash = "767855ad1ef1650c045208e5f32ea69f7bcd5cc1989ae0f4542e13d97ee21b3a"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/polymorph-neoforge-1.1.0+1.21.1.pw.toml"
 hash = "ccd50fafc6fc7d7ea4b1f75ea586aa1c4b3331a105c296399c9a12687bcd323d"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/prickle-neoforge-1.21.1-21.1.11.pw.toml"
 hash = "274c1c5c65330aedfb70c1c8ba844c8e47d593e17b23bd1b9f4fb9a6a6813d89"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/raidsenhanced-1.0.2-1.21.1.pw.toml"
 hash = "5f802c1dc041b62bb3c42c0c0de89984e6fd776d8263b0cce4651a8cd38998a6"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/relics-1.21.1-0.12.8.pw.toml"
 hash = "bdc9667f59086c101b34035388508cb6dc75e49f816ea25bb050204a7a965276"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/resourcefullib-neoforge-1.21-3.0.12.pw.toml"
 hash = "6b5d01023a4d9551cd4eb03d63c8e47b5fb6489fda47a88367106d1983e0c23d"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.pw.toml"
 hash = "8536e55599bc1b8cc7f70e6cad1cc7b4d60944f328161f91dcc482fd872ec16f"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/sable-chunk-guard-1.0.0.pw.toml"
 hash = "e86ad281fe1a7737f0e2b6f8a05d4da596cfffd336ae208a1609ea106780a33f"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/sable-neoforge-1.21.1-2.0.1.pw.toml"
 hash = "d26ee66e4712b1f9d5f430d58e624ed47366f0b2b9bbc722d51bfcb16b8fd7cd"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/sable-neoforge-1.21.1-2.0.6.pw.toml"
 hash = "91ec0a96a1f1e914a170bf51d03926c8bad455c784999a52aa5f3161ceef5588"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/sablejade-1.1.0.pw.toml"
 hash = "10b263938246e3196edcc3fcd01f1b1f8df4be819b06d383ff7bdfb52f11dab2"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/sablejade-1.2.0.pw.toml"
 hash = "fb438ddcf315d0ac4128d8abd75f2859fc01ddc07f0249d4c338754c0bff34d3"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/saturn-mc1.21.1-0.1.5.pw.toml"
 hash = "76a93823ee67041aba73cb5818d10d7d774c685e5d8d5405135447059e7ee132"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/simplyswords-neoforge-1.63.0-1.21.1.pw.toml"
 hash = "f1bb9de60746e70f6d01c97d363f05dddd3a864474589bd807c964ffb9ffcb8a"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/sliceanddice-forge-4.2.4.pw.toml"
 hash = "6b4f7904bc6d4ac62db7ef543a9ee80f9e63cd8678bf40acd0624d1011612d22"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/smarterfarmers-1.21-2.2.4-neoforge.pw.toml"
 hash = "de7200c6e23beae842f39a5ce947bda34f5ada4087e87d3d812bbe6a86486623"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "abc285fb28b8df872e4c2bb31e04fc23e2724d9c84b4cb6fbc4320fc569c758f"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/spark-1.10.124-neoforge.pw.toml"
 hash = "670400cca7743b3f37fbd076bd0e5a235f0715e66c6c546953be4be4883a5db3"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/sparsestructures-neoforge-1.21.1-3.0.pw.toml"
 hash = "f5b639e050065c2d8c887fc87913de46d510885c1722110c28fa42ab5e4a940b"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/supplementaries-neoforge-1.21.1-3.6.7.pw.toml"
 hash = "3cf3825ffa9a2a3c03a409de1456a416e5e342dbb34bdbb72a8c200eda866dcd"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/supplementaries-neoforge-1.21.1-3.6.8.pw.toml"
 hash = "009c182c31ea7738fc65c112d9aa25b207e11d92a18021ef28876ec86f0f2974"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/tfmg-1.2.0.pw.toml"
 hash = "317ab325f3fc625e3ad3092ef72e0c6175164faaccfad1022ad6c28c5c3c1a73"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/the_bumblezone-7.15.0+1.21.1-neoforge.pw.toml"
 hash = "ac5a538c4db72ccaf804e7b5aa59f65830729ada8dfbde82aea8270783aa2e00"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/toxony-0.10.7.pw.toml"
 hash = "2aec05f4b3dd9c256deb2fc6067c31d25c28cc3733aec13fa8c9b59496843a1c"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/webdisplays-1-21-1-fork.pw.toml"
 hash = "a6c59f48deba55d3f8e1e5dce941590152ddc4b3f8c1f77d9fafd09cedc74c3b"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/wits-1.3.0+1.21-neoforge.pw.toml"
 hash = "cd2b484852600a072eeafaa5aa8984f0a4d852fc79ac7fe8a7f15970eaa57470"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/xaerominimap-neoforge-1.21.1-25.3.13.pw.toml"
 hash = "b42694dfdec4a107c694949685c2fcbec3c5f55dcb289bbf035f6b82e4b944a9"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/xaerominimap-neoforge-1.21.1-26.1.0.pw.toml"
 hash = "0a94f765bc314fafdeaaa8e427e269df5e79639d00e58d3716f3f5e8c2ce280b"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/xaeroworldmap-neoforge-1.21.1-1.40.16.pw.toml"
 hash = "f9fc90a510875d8d755a61f7fce9fbb8e043292dcc75703b1c496440c0592a29"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/xaeroworldmap-neoforge-1.21.1-1.41.0.pw.toml"
 hash = "a846077bc9885b38c22cd217337e0b60f58c40c63dff4e564b4c86c98390141f"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.pw.toml"
 hash = "1697a74cc6e75121b4088bc8eb43a740cff9c4fc260582c0273d93cd532b47c7"
+hash-format = "sha256"
 metafile = true
 
 [[files]]
 file = "options.txt"
 hash = "b7b0c981499922d53b677e48dd8336d073a74d2d9a36a494639f22514920df60"
+hash-format = "sha256"
