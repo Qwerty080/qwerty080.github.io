@@ -2224,11 +2224,6 @@ hash = "6b5d01023a4d9551cd4eb03d63c8e47b5fb6489fda47a88367106d1983e0c23d"
 metafile = true
 
 [[files]]
-file = "mods/rinku.pw.toml"
-hash = "ae1cf08b63274496b48438d4bf549578b65e9cd4ee4d03028188765a9c21c4b7"
-metafile = true
-
-[[files]]
 file = "mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.pw.toml"
 hash = "8536e55599bc1b8cc7f70e6cad1cc7b4d60944f328161f91dcc482fd872ec16f"
 metafile = true
