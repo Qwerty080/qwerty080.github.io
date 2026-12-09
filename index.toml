@@ -2690,7 +2690,7 @@ metafile = true
 
 [[files]]
 file = "mods/nethers-exoticism.pw.toml"
-hash = "1f75cccc11b1602307345b8be39ef501f1ec0aeb270445192ee916acfd69321f"
+hash = "a07fe43f05a703450d13ae75247ed4b40a75f01b7f7df44b612febfa0433e8f8"
 hash-format = "sha256"
 metafile = true
 
