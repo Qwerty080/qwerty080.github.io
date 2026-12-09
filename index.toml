@@ -2695,12 +2695,6 @@ hash-format = "sha256"
 metafile = true
 
 [[files]]
-file = "mods/nethers-exoticism.pw.toml"
-hash = "1f75cccc11b1602307345b8be39ef501f1ec0aeb270445192ee916acfd69321f"
-hash-format = "sha256"
-metafile = true
-
-[[files]]
 file = "mods/noisium-neoforge-2.3.0+mc1.21-1.21.1.pw.toml"
 hash = "d1859a0b546beee251932363f6c6494900888897e2204df508aec99c2a59dc4e"
 hash-format = "sha256"
