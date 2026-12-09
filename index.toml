@@ -2683,14 +2683,14 @@ hash-format = "sha256"
 metafile = true
 
 [[files]]
-file = "mods/nether-s-exoticism-1.21.1-1.2.9.pw.toml"
-hash = "fa0a7c85cd2eab52f7c9d7d8c2aec550233efab1c0fe35e79c3e3900630b7ec0"
+file = "mods/netherportalfix-neoforge-1.21.1-21.1.1.pw.toml"
+hash = "a2e05bc859eff2f269924930dfa12e88d9a0b222ea2496dc15aae2a68a80b59a"
 hash-format = "sha256"
 metafile = true
 
 [[files]]
-file = "mods/netherportalfix-neoforge-1.21.1-21.1.1.pw.toml"
-hash = "a2e05bc859eff2f269924930dfa12e88d9a0b222ea2496dc15aae2a68a80b59a"
+file = "mods/nethers-exoticism.pw.toml"
+hash = "1f75cccc11b1602307345b8be39ef501f1ec0aeb270445192ee916acfd69321f"
 hash-format = "sha256"
 metafile = true
 
