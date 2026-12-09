@@ -2534,12 +2534,6 @@ hash-format = "sha256"
 metafile = true
 
 [[files]]
-file = "mods/letsabletick.pw.toml"
-hash = "f2213984282fdf01ef8a3e9352ef1bbba2aa6a128d0920e8f56d2842b866d840"
-hash-format = "sha256"
-metafile = true
-
-[[files]]
 file = "mods/letsdo-bakery-neoforge-2.1.6.pw.toml"
 hash = "f04aeebd61c608aa9c44577be87dcfba46e9b04a7fdd5bf4a483e4516b5f6f14"
 hash-format = "sha256"
