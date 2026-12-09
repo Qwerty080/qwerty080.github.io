@@ -2534,6 +2534,12 @@ hash-format = "sha256"
 metafile = true
 
 [[files]]
+file = "mods/letsabletick.pw.toml"
+hash = "f2213984282fdf01ef8a3e9352ef1bbba2aa6a128d0920e8f56d2842b866d840"
+hash-format = "sha256"
+metafile = true
+
+[[files]]
 file = "mods/letsdo-bakery-neoforge-2.1.6.pw.toml"
 hash = "f04aeebd61c608aa9c44577be87dcfba46e9b04a7fdd5bf4a483e4516b5f6f14"
 hash-format = "sha256"
@@ -2691,6 +2697,12 @@ metafile = true
 [[files]]
 file = "mods/netherportalfix-neoforge-1.21.1-21.1.1.pw.toml"
 hash = "a2e05bc859eff2f269924930dfa12e88d9a0b222ea2496dc15aae2a68a80b59a"
+hash-format = "sha256"
+metafile = true
+
+[[files]]
+file = "mods/nethers-exoticism.pw.toml"
+hash = "1f75cccc11b1602307345b8be39ef501f1ec0aeb270445192ee916acfd69321f"
 hash-format = "sha256"
 metafile = true
 
