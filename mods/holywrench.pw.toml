@@ -1,0 +1,13 @@
+name = "HolyWrench: Survival Debug Stick"
+filename = "holywrench-1.1.1+1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8cf783e86f81bab7a92194cc873cf96b5e6c56f6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6474671
+project-id = 1232232

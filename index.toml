@@ -2486,6 +2486,12 @@ hash-format = "sha256"
 metafile = true
 
 [[files]]
+file = "mods/holywrench.pw.toml"
+hash = "badabd74907f859dc95cda8fe18d7062f7db8ea590fd6593e9166da348bdc039"
+hash-format = "sha256"
+metafile = true
+
+[[files]]
 file = "mods/immersive_paintings-neoforge-1.21.1-0.7.8.pw.toml"
 hash = "6b66bfc8ffb53dd4b889838532c4c285a10854aadf7aae60f7d2fd1540a0cd85"
 hash-format = "sha256"
