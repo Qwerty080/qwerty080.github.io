@@ -2731,6 +2731,11 @@ hash-format = "sha256"
 metafile = true
 
 [[files]]
+file = "mods/rapscallionsandrockhoppers-neoforge-2.0.6+1.21.1.jar"
+hash = "7746dc79bc60612d9d340c29cce5f204b8f3ea186d1ebf82f836aae601568860"
+hash-format = "sha256"
+
+[[files]]
 file = "mods/relics-1.21.1-0.12.8.pw.toml"
 hash = "bdc9667f59086c101b34035388508cb6dc75e49f816ea25bb050204a7a965276"
 hash-format = "sha256"
