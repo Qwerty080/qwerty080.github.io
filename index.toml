@@ -2348,12 +2348,6 @@ hash-format = "sha256"
 metafile = true
 
 [[files]]
-file = "mods/debugstickusage-0.0.1-demo1.pw.toml"
-hash = "8104453da247e1d2572e968496c01c7f125517a39448f5101041dab1c2935481"
-hash-format = "sha256"
-metafile = true
-
-[[files]]
 file = "mods/disarmtripwire-1.0-SNAPSHOT(5).pw.toml"
 hash = "5f3639a0ad34327fa9c78c30aa62433b2026ac4b23b48fbe772f846241bac5a8"
 hash-format = "sha256"
@@ -2733,6 +2727,12 @@ metafile = true
 [[files]]
 file = "mods/relics-1.21.1-0.12.8.pw.toml"
 hash = "bdc9667f59086c101b34035388508cb6dc75e49f816ea25bb050204a7a965276"
+hash-format = "sha256"
+metafile = true
+
+[[files]]
+file = "mods/relics-sable-compat.pw.toml"
+hash = "b766a7605a8e36c7bec0b7edca85f028b03188cc067841ab13b848b4fb1df177"
 hash-format = "sha256"
 metafile = true
 
