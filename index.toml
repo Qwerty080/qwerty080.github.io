@@ -2866,12 +2866,6 @@ hash-format = "sha256"
 metafile = true
 
 [[files]]
-file = "mods/webdisplays-1-21-1-fork.pw.toml"
-hash = "a6c59f48deba55d3f8e1e5dce941590152ddc4b3f8c1f77d9fafd09cedc74c3b"
-hash-format = "sha256"
-metafile = true
-
-[[files]]
 file = "mods/webdisplays-remaster.pw.toml"
 hash = "285c60f3bd420cc176ba890c212f26c7d1560ab78b3de8c891fe4f728b359005"
 hash-format = "sha256"
