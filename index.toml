@@ -2120,10 +2120,9 @@ hash-format = "sha256"
 metafile = true
 
 [[files]]
-file = "mods/alexscaves-2.0.10.pw.toml"
-hash = "9c2aa6930b61a6eca35d0cf532f291f2ded0b21a7610eec3d5bb23afbed027a7"
+file = "mods/alexscaves-2.0.10.jar"
+hash = "7f0cdaf0c931e73fc968dc1704ae4b1d61d12b0b3cbe51be0e7bbb087d7b39fa"
 hash-format = "sha256"
-metafile = true
 
 [[files]]
 file = "mods/alexsmobs-1.22.17.pw.toml"
@@ -2346,6 +2345,11 @@ file = "mods/curios-neoforge-9.5.1+1.21.1.pw.toml"
 hash = "71c78c3d2a3d92e89755886711feb2ec3ddb0bb416f1b5ea0286e8bcbb3a0fb0"
 hash-format = "sha256"
 metafile = true
+
+[[files]]
+file = "mods/desktop.ini"
+hash = "5e7723c813f6659a0bd09774f2bf969051b5326a5d2c23d7c283f4580cbb87ba"
+hash-format = "sha256"
 
 [[files]]
 file = "mods/disarmtripwire-1.0-SNAPSHOT(5).pw.toml"
