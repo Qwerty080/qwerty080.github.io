@@ -2872,6 +2872,17 @@ hash-format = "sha256"
 metafile = true
 
 [[files]]
+file = "mods/webdisplays-remaster.pw.toml"
+hash = "285c60f3bd420cc176ba890c212f26c7d1560ab78b3de8c891fe4f728b359005"
+hash-format = "sha256"
+metafile = true
+
+[[files]]
+file = "mods/webdisplays_sable_compat-1.3.3.jar"
+hash = "8a96160743a12f49ce7565b8bbf32bb46aeb0fe42a02c98314d28fd1cda51803"
+hash-format = "sha256"
+
+[[files]]
 file = "mods/wits-1.3.0+1.21-neoforge.pw.toml"
 hash = "cd2b484852600a072eeafaa5aa8984f0a4d852fc79ac7fe8a7f15970eaa57470"
 hash-format = "sha256"
